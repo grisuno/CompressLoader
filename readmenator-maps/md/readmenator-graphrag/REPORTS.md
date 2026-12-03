@@ -1,6 +1,6 @@
 # GraphRAG Community Reports
 
-Entities: 556 | Relationships: 907 | Communities: 3 | Themes: 0 | Text units: 477
+Entities: 557 | Relationships: 908 | Communities: 3 | Themes: 0 | Text units: 478
 
 Query with `readmenator . ask "<question>"` (local: BM25 + Personalized PageRank; global: map-reduce over these reports) or the MCP tool `readmenator.graphrag`.
 
@@ -22,7 +22,7 @@ Query with `readmenator . ask "<question>"` (local: BM25 + Personalized PageRank
 - `app.py` ranks 1 by PageRank, 0 importers, 0 symbols: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación: xx/xx/xxxx Licencia: GPL v3  Descripción:
 - `crypter.py` ranks 2 by PageRank, 0 importers, 3 symbols: change_ext: Reemplaza la extensión del archivo por una nueva (sin el punto).
 - `install.sh` ranks 3 by PageRank, 0 importers, 0 symbols.
-- Hotspot `loader4.c`: 60 symbols, 11 connections (score 0.81).
+- Hotspot `loader4.c`: 61 symbols, 11 connections (score 0.82).
 - Hotspot `loader2.c`: 53 symbols, 11 connections (score 0.77).
 - Dataflow: 8 INFERRED issues (first: UNCHECKED_ALLOC in main).
 - Key entities: file:loader4.c, file:loader3.c, file:loader2.c, file:loader.c, file:lzss.c, file:crypter.py, file:test.c, file:unpack.c

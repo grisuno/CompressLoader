@@ -1,6 +1,6 @@
 # Audit Report
 
-*Project: CompressLoader | 2026-11-23 | offline, deterministic*
+*Project: CompressLoader | 2026-12-03 | offline, deterministic*
 
 ## Confidence Trail
 
@@ -31,7 +31,7 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 ## Token Benchmark
 
-- Wiki index plus community pages estimate: ~3840 tokens (chars/4).
+- Wiki index plus community pages estimate: ~3826 tokens (chars/4).
 - Full re-read of every source file would cost strictly more on any non-trivial project; this wiki is the cheaper entry point.
 - Generation cost: $0, offline, no network calls.
 

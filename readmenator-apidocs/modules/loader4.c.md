@@ -1,6 +1,6 @@
 # `loader4.c`
 
-> Source: [loader4.c:1](../../loader4.c#L1) | language `c` | coverage 24.6% | [API index](../index.md)
+> Source: [loader4.c:1](../../loader4.c#L1) | language `c` | coverage 22.8% | [API index](../index.md)
 
 ## Contents
 
@@ -740,13 +740,11 @@ void PELoader(char* data, DWORD datasize)
 
 ### `anti_analysis`
 
-`function` | [loader4.c:699](../../loader4.c#L699)
+`function` | [loader4.c:724](../../loader4.c#L724)
 
 ```c
 BOOL anti_analysis()
 ```
-
-================== ANTI-ANALYSIS & CLEANUP ==================
 
 **Returns:** `BOOL`
 
@@ -758,7 +756,7 @@ BOOL anti_analysis()
 
 ### `selfDestruct`
 
-`function` | [loader4.c:720](../../loader4.c#L720)
+`function` | [loader4.c:754](../../loader4.c#L754)
 
 ```c
 void selfDestruct()
@@ -774,7 +772,7 @@ void selfDestruct()
 
 ### `getNtdll`
 
-`function` | [loader4.c:747](../../loader4.c#L747)
+`function` | [loader4.c:781](../../loader4.c#L781)
 
 ```c
 LPVOID getNtdll()
@@ -794,7 +792,7 @@ LPVOID getNtdll()
 
 ### `Unhook`
 
-`function` | [loader4.c:785](../../loader4.c#L785)
+`function` | [loader4.c:819](../../loader4.c#L819)
 
 ```c
 BOOL Unhook(LPVOID cleanNtdll)
@@ -818,7 +816,7 @@ BOOL Unhook(LPVOID cleanNtdll)
 
 ### `GetData`
 
-`function` | [loader4.c:811](../../loader4.c#L811)
+`function` | [loader4.c:845](../../loader4.c#L845)
 
 ```c
 DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)
@@ -844,7 +842,7 @@ DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)
 
 ### `main`
 
-`function` | [loader4.c:879](../../loader4.c#L879)
+`function` | [loader4.c:913](../../loader4.c#L913)
 
 ```c
 int main(int argc, char** argv)

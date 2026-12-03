@@ -1,6 +1,6 @@
 # Documentation Coverage
 
-Overall: **21.6%** (89 of 412 public modules, types, and callables). Data members are excluded from the ratio.
+Overall: **21.4%** (88 of 412 public modules, types, and callables). Data members are excluded from the ratio.
 
 [Back to index](index.md)
 
@@ -8,7 +8,7 @@ Overall: **21.6%** (89 of 412 public modules, types, and callables). Data member
 
 | Kind | Documented | Total | Coverage |
 |---|---|---|---|
-| function | 47 | 224 | 21.0% |
+| function | 46 | 224 | 20.5% |
 | macro | 19 | 126 | 15.1% |
 | module | 7 | 16 | 43.8% |
 | struct | 8 | 33 | 24.2% |
@@ -24,10 +24,10 @@ Overall: **21.6%** (89 of 412 public modules, types, and callables). Data member
 | [`loader.c`](modules/loader.c.md) | 6 | 42 | 14.3% |
 | [`lz4.h`](modules/lz4.h.md) | 2 | 14 | 14.3% |
 | [`loader3.c`](modules/loader3.c.md) | 10 | 50 | 20.0% |
+| [`loader4.c`](modules/loader4.c.md) | 13 | 57 | 22.8% |
 | [`loader5.c`](modules/loader5.c.md) | 13 | 55 | 23.6% |
 | [`loader6.c`](modules/loader6.c.md) | 13 | 55 | 23.6% |
 | [`aes.h`](modules/aes.h.md) | 5 | 21 | 23.8% |
-| [`loader4.c`](modules/loader4.c.md) | 14 | 57 | 24.6% |
 | [`crypter`](modules/crypter.py.md) | 1 | 4 | 25.0% |
 | [`lz4.c`](modules/lz4.c.md) | 6 | 24 | 25.0% |
 | [`aes.c`](modules/aes.c.md) | 8 | 24 | 33.3% |
@@ -39,7 +39,7 @@ Overall: **21.6%** (89 of 412 public modules, types, and callables). Data member
 
 DOC001 undocumented public item, DOC002 parameter not documented, DOC003 documented parameter missing from the signature (stale doc), DOC004 return value not documented, DOC005 raised exception not documented.
 
-DOC001: 323
+DOC001: 324
 
 - DOC001 `aes.c:5` macro Nb is not documented
 - DOC001 `aes.c:9` macro KEYLEN_256 is not documented
@@ -237,8 +237,9 @@ DOC001: 323
 - DOC001 `loader4.c:609` function hookExitProcess is not documented
 - DOC001 `loader4.c:613` function RunPE is not documented
 - DOC001 `loader4.c:619` function PELoader is not documented
-- DOC001 `loader4.c:720` function selfDestruct is not documented
-- DOC001 `loader4.c:785` function Unhook is not documented
+- DOC001 `loader4.c:724` function anti_analysis is not documented
+- DOC001 `loader4.c:754` function selfDestruct is not documented
+- DOC001 `loader4.c:819` function Unhook is not documented
 - DOC001 `loader5.c:1` module loader5.c is not documented
 - DOC001 `loader5.c:14` macro WIN32_LEAN_AND_MEAN is not documented
 - DOC001 `loader5.c:29` macro _CRT_SECURE_NO_WARNINGS is not documented

@@ -19,7 +19,7 @@
       ],
       [
         "loader4.c",
-        6.0
+        6.1000000000000005
       ],
       [
         "loader2.c",
@@ -47,9 +47,9 @@
         "id": 0,
         "label": "root: loader5",
         "file_ids": [
-          "lz4.c",
           "loader6.c",
           "lz4.h",
+          "lz4.c",
           "loader5.c"
         ],
         "cohesion": 1.0,

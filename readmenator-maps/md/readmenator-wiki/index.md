@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-11-23 | 17 files | 3 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-03 | 17 files | 3 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -18,13 +18,13 @@ Open work clusters around documentation (47% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 17 |
-| Symbols | 470 |
+| Symbols | 471 |
 | Resolved imports | 4 |
 | Languages | c, h, py, sh |
 | Communities | 3 |
 | Doc coverage | 47% (8/17 files) |
 | Security findings | 0 |
-| Estimated read cost | ~3930 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~3916 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -51,7 +51,7 @@ readmenator query "<question>" --target CompressLoader
 | `loader6.c` | 8.5 |
 | `lz4.h` | 7.3 |
 | `aes.c` | 6.3 |
-| `loader4.c` | 6.0 |
+| `loader4.c` | 6.1 |
 
 ## Strongest Connections
 

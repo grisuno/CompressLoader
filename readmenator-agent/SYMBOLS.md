@@ -225,7 +225,7 @@
 | `EJ` | macro | `loader4.c:63` | `#define EJ` |
 | `F` | macro | `loader4.c:66` | `#define F` |
 | `FluctuationMetadata` | struct | `loader4.c:287` | `` |
-| `GetData` | function | `loader4.c:811` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)` |
+| `GetData` | function | `loader4.c:845` | `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)` |
 | `GetNTHeaders` | function | `loader4.c:522` | `char* GetNTHeaders(char* pe_buffer)` |
 | `GetPEDirectory` | function | `loader4.c:533` | `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)` |
 | `HookTrampolineBuffers` | struct | `loader4.c:295` | `` |
@@ -246,18 +246,19 @@
 | `SetHWBP_NtContinue` | function | `loader4.c:132` | `BOOL SetHWBP_NtContinue(PVOID targetAddr, DWORD index)` |
 | `UPTR` | type_alias | `loader4.c:276` | `typedef UINT64 UPTR;` |
 | `UPTR` | type_alias | `loader4.c:278` | `typedef UINT32 UPTR;` |
-| `Unhook` | function | `loader4.c:785` | `BOOL Unhook(LPVOID cleanNtdll)` |
+| `Unhook` | function | `loader4.c:819` | `BOOL Unhook(LPVOID cleanNtdll)` |
 | `VEHHandler` | function | `loader4.c:458` | `LONG NTAPI VEHHandler(PEXCEPTION_POINTERS xp)` |
 | `WIN32_LEAN_AND_MEAN` | macro | `loader4.c:17` | `#define WIN32_LEAN_AND_MEAN` |
 | `XK` | macro | `loader4.c:42` | `#define XK` |
 | `_CRT_RAND_S` | macro | `loader4.c:16` | `#define _CRT_RAND_S` |
 | `_CRT_SECURE_NO_WARNINGS` | macro | `loader4.c:52` | `#define _CRT_SECURE_NO_WARNINGS` |
-| `anti_analysis` | function | `loader4.c:699` | `BOOL anti_analysis()` |
+| `aa_flag` | function | `loader4.c:714` | `static int aa_flag(const char* name)` |
+| `anti_analysis` | function | `loader4.c:724` | `BOOL anti_analysis()` |
 | `deobf` | function | `loader4.c:124` | `void deobf(const char* src, char* dst, size_t max_len)` |
 | `fastTrampoline` | function | `loader4.c:419` | `bool fastTrampoline(bool install, BYTE *target, LPVOID jump, HookTrampolineBuffers *b)` |
 | `freeargvA` | function | `loader4.c:506` | `void freeargvA(char** array, int Argc)` |
 | `freeargvW` | function | `loader4.c:514` | `void freeargvW(wchar_t** array, int Argc)` |
-| `getNtdll` | function | `loader4.c:747` | `LPVOID getNtdll()` |
+| `getNtdll` | function | `loader4.c:781` | `LPVOID getNtdll()` |
 | `get_return_address` | function | `loader4.c:351` | `static inline UPTR get_return_address(void)` |
 | `hookExitProcess` | function | `loader4.c:609` | `void __stdcall hookExitProcess(UINT statuscode)` |
 | `hookGetCommandLineA` | function | `loader4.c:594` | `LPSTR hookGetCommandLineA()` |
@@ -271,11 +272,11 @@
 | `isShellcodeThread` | function | `loader4.c:362` | `bool isShellcodeThread(LPVOID addr)` |
 | `log` | macro | `loader4.c:327` | `#define log(...)` |
 | `lzss_decode_mem` | function | `loader4.c:163` | `BOOL lzss_decode_mem(const unsigned char* input, size_t input_size, unsigned char** output, size_...` |
-| `main` | function | `loader4.c:879` | `int main(int argc, char** argv)` |
+| `main` | function | `loader4.c:913` | `int main(int argc, char** argv)` |
 | `masqueradeCmdline` | function | `loader4.c:476` | `void masqueradeCmdline()` |
 | `read_bit` | function | `loader4.c:104` | `static int read_bit(BitReader* br)` |
 | `read_bits` | function | `loader4.c:113` | `static int read_bits(BitReader* br, int n)` |
-| `selfDestruct` | function | `loader4.c:720` | `void selfDestruct()` |
+| `selfDestruct` | function | `loader4.c:754` | `void selfDestruct()` |
 | `shellcodeEncryptDecrypt` | function | `loader4.c:371` | `void shellcodeEncryptDecrypt(LPVOID caller)` |
 | `xor32` | function | `loader4.c:355` | `void xor32(uint8_t *buf, SIZE_T sz, uint32_t key)` |
 | `BitReader` | struct | `loader5.c:290` | `` |

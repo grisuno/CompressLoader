@@ -194,8 +194,9 @@
 {"code":"DOC001","uid":"loader4.c::hookExitProcess","file":"loader4.c","line":609,"message":"function hookExitProcess is not documented"}
 {"code":"DOC001","uid":"loader4.c::RunPE","file":"loader4.c","line":613,"message":"function RunPE is not documented"}
 {"code":"DOC001","uid":"loader4.c::PELoader","file":"loader4.c","line":619,"message":"function PELoader is not documented"}
-{"code":"DOC001","uid":"loader4.c::selfDestruct","file":"loader4.c","line":720,"message":"function selfDestruct is not documented"}
-{"code":"DOC001","uid":"loader4.c::Unhook","file":"loader4.c","line":785,"message":"function Unhook is not documented"}
+{"code":"DOC001","uid":"loader4.c::anti_analysis","file":"loader4.c","line":724,"message":"function anti_analysis is not documented"}
+{"code":"DOC001","uid":"loader4.c::selfDestruct","file":"loader4.c","line":754,"message":"function selfDestruct is not documented"}
+{"code":"DOC001","uid":"loader4.c::Unhook","file":"loader4.c","line":819,"message":"function Unhook is not documented"}
 {"code":"DOC001","uid":"loader5.c","file":"loader5.c","line":1,"message":"module loader5.c is not documented"}
 {"code":"DOC001","uid":"loader5.c::WIN32_LEAN_AND_MEAN","file":"loader5.c","line":14,"message":"macro WIN32_LEAN_AND_MEAN is not documented"}
 {"code":"DOC001","uid":"loader5.c::_CRT_SECURE_NO_WARNINGS","file":"loader5.c","line":29,"message":"macro _CRT_SECURE_NO_WARNINGS is not documented"}

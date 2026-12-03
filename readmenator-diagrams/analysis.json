@@ -1,7 +1,7 @@
 {
  "metadata": {
-  "generated_at": "2026-11-23T04:50:18.201035+00:00",
-  "source_tree_hash": "e8071a7f7f079c6b7595896a48293d7d6a9094060dc7fbca590913d72b321822",
+  "generated_at": "2026-12-03T20:16:51.321212+00:00",
+  "source_tree_hash": "546898513470cbddcbbe0f476206b794ca96f864b1d75156e8880e8085acb334",
   "repo_name": "CompressLoader",
   "depth_level": 1,
   "depth_cap": 3,
@@ -49,7 +49,7 @@
   },
   "loader4.c": {
    "language": "c",
-   "symbols": 60
+   "symbols": 61
   },
   "loader5.c": {
    "language": "c",
@@ -2113,57 +2113,65 @@
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::PELoader",
    "start_line": 619,
-   "end_line": 698,
+   "end_line": 713,
    "type": "FUNCTION",
    "content_hash": "3ebe86b746c8f01d"
+  },
+  "loader4.c|loader4.c::aa_flag": {
+   "file_path": "loader4.c",
+   "qualified_name": "loader4.c::aa_flag",
+   "start_line": 714,
+   "end_line": 723,
+   "type": "FUNCTION",
+   "content_hash": "01728ec61e7686ab"
   },
   "loader4.c|loader4.c::anti_analysis": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::anti_analysis",
-   "start_line": 699,
-   "end_line": 719,
+   "start_line": 724,
+   "end_line": 753,
    "type": "FUNCTION",
-   "content_hash": "fb7715b405a603a5"
+   "content_hash": "ba037d74c0404928"
   },
   "loader4.c|loader4.c::selfDestruct": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::selfDestruct",
-   "start_line": 720,
-   "end_line": 746,
+   "start_line": 754,
+   "end_line": 780,
    "type": "FUNCTION",
-   "content_hash": "91daa901bb57fee8"
+   "content_hash": "56d4c99abcdbca8d"
   },
   "loader4.c|loader4.c::getNtdll": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::getNtdll",
-   "start_line": 747,
-   "end_line": 784,
+   "start_line": 781,
+   "end_line": 818,
    "type": "FUNCTION",
-   "content_hash": "3938756d2eee3490"
+   "content_hash": "dbafd4de672bedf2"
   },
   "loader4.c|loader4.c::Unhook": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::Unhook",
-   "start_line": 785,
-   "end_line": 810,
+   "start_line": 819,
+   "end_line": 844,
    "type": "FUNCTION",
-   "content_hash": "01c0414867c5fff9"
+   "content_hash": "3c4554f9bc573512"
   },
   "loader4.c|loader4.c::GetData": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::GetData",
-   "start_line": 811,
-   "end_line": 878,
+   "start_line": 845,
+   "end_line": 912,
    "type": "FUNCTION",
-   "content_hash": "56d58a2d48ed3b66"
+   "content_hash": "00c54fab9db90595"
   },
   "loader4.c|loader4.c::main": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::main",
-   "start_line": 879,
-   "end_line": 991,
+   "start_line": 913,
+   "end_line": 1025,
    "type": "FUNCTION",
-   "content_hash": "c97bfdec4b19d07a"
+   "content_hash": "b8d15cf2bfdaae76"
   },
   "loader5.c|loader5.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "loader5.c",

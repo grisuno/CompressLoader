@@ -1,15 +1,15 @@
 {
   "tool": "readmenator",
   "schema_version": 2,
-  "generated_at": "2026-11-23T04:48:07Z",
+  "generated_at": "2026-12-03T20:12:39Z",
   "project_root": ".",
   "project_name": "CompressLoader",
-  "git_commit": "243139a559a7ced0db12192c9a2ad7357fa70cf9",
+  "git_commit": "23470ddb3cd2d490a17bf86e383bc1967cf095cd",
   "git_branch": "main",
-  "source_fingerprint": "e8071a7f7f079c6b7595896a48293d7d6a9094060dc7fbca590913d72b321822",
+  "source_fingerprint": "546898513470cbddcbbe0f476206b794ca96f864b1d75156e8880e8085acb334",
   "freshness_check": "readmenator . fresh  # exit 0 = docs match sources, exit 1 = run: readmenator . --rebuild",
   "files": 17,
-  "symbols": 470,
+  "symbols": 471,
   "imports": 91,
   "calls": 50,
   "inherits": 0,
@@ -45,8 +45,8 @@
   "documents": [
     {
       "path": "API.md",
-      "lines": 326,
-      "approx_tokens": 7474
+      "lines": 327,
+      "approx_tokens": 7493
     },
     {
       "path": "ARCHITECTURE.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "KB_root.md",
-      "lines": 480,
-      "approx_tokens": 8334
+      "lines": 481,
+      "approx_tokens": 8352
     },
     {
       "path": "KB_root_p2.md",
@@ -90,8 +90,8 @@
     },
     {
       "path": "SYMBOLS.md",
-      "lines": 474,
-      "approx_tokens": 10222
+      "lines": 475,
+      "approx_tokens": 10243
     },
     {
       "path": "recipes/add-function.md",

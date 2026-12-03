@@ -177,12 +177,13 @@ Imported by: `aes.c`
 - `hookExitProcess` (function) `loader4.c:609` `void __stdcall hookExitProcess(UINT statuscode)`
 - `RunPE` (function) `loader4.c:613` `DWORD WINAPI RunPE(LPVOID lpParameter)`
 - `PELoader` (function) `loader4.c:619` `void PELoader(char* data, DWORD datasize)`
-- `anti_analysis` (function) `loader4.c:699` `BOOL anti_analysis()`
-- `selfDestruct` (function) `loader4.c:720` `void selfDestruct()`
-- `getNtdll` (function) `loader4.c:747` `LPVOID getNtdll()`
-- `Unhook` (function) `loader4.c:785` `BOOL Unhook(LPVOID cleanNtdll)`
-- `GetData` (function) `loader4.c:811` `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
-- `main` (function) `loader4.c:879` `int main(int argc, char** argv)`
+- `aa_flag` (function) `loader4.c:714` `static int aa_flag(const char* name)`
+- `anti_analysis` (function) `loader4.c:724` `BOOL anti_analysis()`
+- `selfDestruct` (function) `loader4.c:754` `void selfDestruct()`
+- `getNtdll` (function) `loader4.c:781` `LPVOID getNtdll()`
+- `Unhook` (function) `loader4.c:819` `BOOL Unhook(LPVOID cleanNtdll)`
+- `GetData` (function) `loader4.c:845` `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
+- `main` (function) `loader4.c:913` `int main(int argc, char** argv)`
 
 ## loader5.c
 Depends on: `lz4.h`

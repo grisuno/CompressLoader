@@ -8,7 +8,7 @@ These files have the most connections. Changes here have high blast radius.
 - `loader6.c` (score: 8.50)
 - `lz4.h` (score: 7.30, imported by 3 files)
 - `aes.c` (score: 6.30)
-- `loader4.c` (score: 6.00)
+- `loader4.c` (score: 6.10)
 - `loader2.c` (score: 5.30)
 - `loader3.c` (score: 5.30)
 - `lz4.c` (score: 4.80)
@@ -43,7 +43,7 @@ Editing these files can break the listed number of dependents. Run their tests a
 - `loader2.c:770` `main` [UNCHECKED_ALLOC] `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
 - `loader3.c:809` `main` [UNCHECKED_ALLOC] `whost`: Result of allocator stored in `whost` is never checked against NULL.
 - `loader3.c:812` `main` [UNCHECKED_ALLOC] `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
-- `loader4.c:938` `main` [UNCHECKED_ALLOC] `whost`: Result of allocator stored in `whost` is never checked against NULL.
-- `loader4.c:941` `main` [UNCHECKED_ALLOC] `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
+- `loader4.c:972` `main` [UNCHECKED_ALLOC] `whost`: Result of allocator stored in `whost` is never checked against NULL.
+- `loader4.c:975` `main` [UNCHECKED_ALLOC] `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
 - `loader5.c:1030` `main` [UNCHECKED_ALLOC] `whost`: Result of allocator stored in `whost` is never checked against NULL.
 - `loader5.c:1033` `main` [UNCHECKED_ALLOC] `wresource`: Result of allocator stored in `wresource` is never checked against NULL.

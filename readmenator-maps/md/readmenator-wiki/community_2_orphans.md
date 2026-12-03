@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 11 file(s) rooted at `root` with dominant language c (cohesion 0.00). Central symbols: `12`, `AESencrypt`, `BitReader`, `DATA`, `DecryptAES`, `EI`, `EJ`, `F`. Core file: `loader4.c` (60 symbols). Documented purpose: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación: xx/xx/xxxx Licencia: GPL v3  Descripción:.
+This community groups 11 file(s) rooted at `root` with dominant language c (cohesion 0.00). Central symbols: `12`, `AESencrypt`, `BitReader`, `DATA`, `DecryptAES`, `EI`, `EJ`, `F`. Core file: `loader4.c` (61 symbols). Documented purpose: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación: xx/xx/xxxx Licencia: GPL v3  Descripción:.
 
 ## Files
 
@@ -16,7 +16,7 @@ This community groups 11 file(s) rooted at `root` with dominant language c (cohe
 | `loader.c` | c | utility | 43 | no |
 | `loader2.c` | c | utility | 53 | yes |
 | `loader3.c` | c | utility | 53 | no |
-| `loader4.c` | c | utility | 60 | no |
+| `loader4.c` | c | utility | 61 | no |
 | `lzss.c` | c | utility | 14 | yes |
 | `pack.c` | c | utility | 3 | yes |
 | `test.c` | c | testing | 3 | yes |
@@ -73,8 +73,8 @@ This community groups 11 file(s) rooted at `root` with dominant language c (cohe
 - [dataflow UNCHECKED_ALLOC] `loader2.c:770` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] `loader3.c:809` `main` `whost`: Result of allocator stored in `whost` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] `loader3.c:812` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `loader4.c:938` `main` `whost`: Result of allocator stored in `whost` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `loader4.c:941` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `loader4.c:972` `main` `whost`: Result of allocator stored in `whost` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `loader4.c:975` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
 
 ## Open Questions
 

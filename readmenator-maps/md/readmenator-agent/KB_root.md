@@ -309,12 +309,13 @@ Pages: [KB_root.md](KB_root.md), [KB_root_p2.md](KB_root_p2.md)
   - `hookExitProcess` (function, line 609) `void __stdcall hookExitProcess(UINT statuscode)`
   - `RunPE` (function, line 613) `DWORD WINAPI RunPE(LPVOID lpParameter)`
   - `PELoader` (function, line 619) `void PELoader(char* data, DWORD datasize)`
-  - `anti_analysis` (function, line 699) `BOOL anti_analysis()`
-  - `selfDestruct` (function, line 720) `void selfDestruct()`
-  - `getNtdll` (function, line 747) `LPVOID getNtdll()`
-  - `Unhook` (function, line 785) `BOOL Unhook(LPVOID cleanNtdll)`
-  - `GetData` (function, line 811) `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
-  - `main` (function, line 879) `int main(int argc, char** argv)`
+  - `aa_flag` (function, line 714) `static int aa_flag(const char* name)`
+  - `anti_analysis` (function, line 724) `BOOL anti_analysis()`
+  - `selfDestruct` (function, line 754) `void selfDestruct()`
+  - `getNtdll` (function, line 781) `LPVOID getNtdll()`
+  - `Unhook` (function, line 819) `BOOL Unhook(LPVOID cleanNtdll)`
+  - `GetData` (function, line 845) `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
+  - `main` (function, line 913) `int main(int argc, char** argv)`
   - `_CRT_RAND_S` (macro, line 16) `#define _CRT_RAND_S`
   - `WIN32_LEAN_AND_MEAN` (macro, line 17) `#define WIN32_LEAN_AND_MEAN`
   - `XK` (macro, line 42) `#define XK`

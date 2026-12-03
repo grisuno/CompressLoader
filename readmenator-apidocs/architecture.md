@@ -12,7 +12,7 @@ flowchart TB
     classDef entry fill:#0e7490,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
     subgraph lane_0["Tier 1"]
         direction LR
-        n_d__root_["(root)<br/>10 files, 232 symbols<br/>Core / utility"]:::entry
+        n_d__root_["(root)<br/>10 files, 233 symbols<br/>Core / utility"]:::entry
         n_c1["root: aes<br/>2 files, 64 symbols<br/>Core / utility"]:::default
         n_c0["root: loader5<br/>4 files, 171 symbols<br/>Core / utility"]:::default
     end

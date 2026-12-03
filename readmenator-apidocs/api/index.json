@@ -24,15 +24,15 @@
  },
  "coverage": {
   "overall": {
-   "documented": 89,
+   "documented": 88,
    "total": 412,
-   "percent": 21.6
+   "percent": 21.4
   },
   "by_kind": {
    "function": {
-    "documented": 47,
+    "documented": 46,
     "total": 224,
-    "percent": 21.0
+    "percent": 20.5
    },
    "macro": {
     "documented": 19,
@@ -97,9 +97,9 @@
     "percent": 20.0
    },
    "loader4.c": {
-    "documented": 14,
+    "documented": 13,
     "total": 57,
-    "percent": 24.6
+    "percent": 22.8
    },
    "loader5.c": {
     "documented": 13,
@@ -222,7 +222,7 @@
  ],
  "warnings": {
   "path": "warnings.jsonl",
-  "total": 323
+  "total": 324
  },
  "usage": [
   "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",

@@ -12,6 +12,16 @@ INSTALL_DIR ?= /home/grisun0/LazyOwn/sessions
 PAYLOAD_DIR := payloads
 PE_FILE     ?= /dev/null  # override: make payload PE_FILE=mimikatz.exe
 
+# Compile-time lab knobs (payload.json anti_analysis): no runtime escape hatch ships.
+PAYLOAD_FILE ?= ../../../payload.json
+LAB_FLAGS := $(shell python3 -c "import json,os,sys;\
+aa=(json.load(open(os.environ.get('PAYLOAD_FILE','$(PAYLOAD_FILE)'))).get('anti_analysis',{}) if os.path.exists(os.environ.get('PAYLOAD_FILE','$(PAYLOAD_FILE)')) else {});\
+truthy=lambda v: str(v).strip().lower() in ('1','true','yes','on');\
+f='';\
+f+=' -DLZ_ALLOW_VM' if truthy(aa.get('allow_vm_build',0)) else '';\
+f+=' -DLZ_LAB_INSECURE_TLS' if truthy(aa.get('lab_insecure_tls',0)) else '';\
+print(f)" 2>/dev/null)
+
 SERVER_HOST ?= 0.0.0.0
 SERVER_PORT ?= 8080
 
@@ -90,8 +100,8 @@ LOADER_EXES := $(LOADER_SRCS:.c=.exe)
 loaders: $(LOADER_EXES)
 
 %.exe: %.c
-	@echo "$(YELLOW)[*] Cross-compiling $< -> $@$(RESET)"
-	$(MINGW) $(CFLAGS) $< -o $@ $(WINFLAGS) 2>&1 || (echo "$(RED)[-] Cross-compile failed — is mingw-w64 installed?$(RESET)" && exit 1)
+	@echo "$(YELLOW)[*] Cross-compiling $< -> $@ $(LAB_FLAGS)$(RESET)"
+	$(MINGW) $(CFLAGS) $(LAB_FLAGS) $< -o $@ $(WINFLAGS) 2>&1 || (echo "$(RED)[-] Cross-compile failed — is mingw-w64 installed?$(RESET)" && exit 1)
 	@echo "$(GREEN)[+] $@ built ($$(stat -c%s $@) bytes)$(RESET)"
 
 # ── Full cycle test ────────────────────────────────────
