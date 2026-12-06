@@ -47,10 +47,10 @@
         "id": 0,
         "label": "root: loader5",
         "file_ids": [
-          "loader6.c",
           "lz4.h",
-          "lz4.c",
-          "loader5.c"
+          "loader6.c",
+          "loader5.c",
+          "lz4.c"
         ],
         "cohesion": 1.0,
         "size": 4
@@ -59,8 +59,8 @@
         "id": 1,
         "label": "root: aes",
         "file_ids": [
-          "aes.h",
-          "aes.c"
+          "aes.c",
+          "aes.h"
         ],
         "cohesion": 1.0,
         "size": 2

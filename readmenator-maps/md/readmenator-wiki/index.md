@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-12-03 | 17 files | 3 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-06 | 17 files | 3 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
