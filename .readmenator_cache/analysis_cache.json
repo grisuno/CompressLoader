@@ -49,8 +49,8 @@
         "file_ids": [
           "lz4.h",
           "loader6.c",
-          "loader5.c",
-          "lz4.c"
+          "lz4.c",
+          "loader5.c"
         ],
         "cohesion": 1.0,
         "size": 4

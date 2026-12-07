@@ -12,7 +12,7 @@
 **Total Files Parsed:** 17 | **Total Symbols Extracted:** 471 | **Total Imports:** 91
  | **Resolved Imports:** 4
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:4004241 | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:57dd0d3 | date:2026-07-18 -->
 
 
 ## Table of Contents

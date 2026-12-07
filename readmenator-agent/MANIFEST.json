@@ -1,10 +1,10 @@
 {
   "tool": "readmenator",
   "schema_version": 2,
-  "generated_at": "2026-12-06T21:33:47Z",
+  "generated_at": "2026-12-07T22:27:14Z",
   "project_root": ".",
   "project_name": "CompressLoader",
-  "git_commit": "4004241b895afcb00b779cbf45eb2aa4e156ac47",
+  "git_commit": "57dd0d39b1dbc64d164fc02bb16e72f91fbae8b5",
   "git_branch": "main",
   "source_fingerprint": "546898513470cbddcbbe0f476206b794ca96f864b1d75156e8880e8085acb334",
   "freshness_check": "readmenator . fresh  # exit 0 = docs match sources, exit 1 = run: readmenator . --rebuild",

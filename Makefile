@@ -23,7 +23,7 @@ f+=' -DLZ_LAB_INSECURE_TLS' if truthy(aa.get('lab_insecure_tls',0)) else '';\
 print(f)" 2>/dev/null)
 
 SERVER_HOST ?= 0.0.0.0
-SERVER_PORT ?= 8080
+SERVER_PORT ?= 8088
 
 TEST_FILE  := /tmp/cl_test_data.bin
 TEST_LZSS  := /tmp/cl_test.lzss
