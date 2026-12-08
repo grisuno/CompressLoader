@@ -8,9 +8,13 @@ LDFLAGS  := -lm
 WINFLAGS := -lwinhttp -lcrypt32 -lpsapi -static
 STRIP    := strip
 
-INSTALL_DIR ?= /home/grisun0/LazyOwn/sessions
-PAYLOAD_DIR := payloads
-PE_FILE     ?= /dev/null  # override: make payload PE_FILE=mimikatz.exe
+# Portable paths: derive the LazyOwn tree from this checkout, never hardcode a
+# user's home. Works for any clone location; override on the command line.
+LAZYOWN_ROOT := $(abspath $(CURDIR)/../../..)
+SESSIONS_DIR ?= $(LAZYOWN_ROOT)/sessions
+INSTALL_DIR  ?= $(if $(wildcard $(LAZYOWN_ROOT)/payload.json),$(SESSIONS_DIR),$(CURDIR)/dist)
+PAYLOAD_DIR  := payloads
+PE_FILE      ?= /dev/null  # override: make payload PE_FILE=/path/to/target.exe
 
 # Compile-time lab knobs (payload.json anti_analysis): no runtime escape hatch ships.
 PAYLOAD_FILE ?= ../../../payload.json
@@ -171,18 +175,30 @@ uninstall:
 	done
 	@echo "$(GREEN)[+] Uninstalled$(RESET)"
 
-# ── Serve payloads ─────────────────────────────────────
+# ── Stage payload for LazyOwn's C2 ─────────────────────
+# LazyOwn's C2 serves /s/<filename> straight from sessions/, so there is no
+# reason to start a second web server here. This target copies payload.bin
+# (and any built loaders) into the LazyOwn sessions/ dir so the loader can
+# pull /s/payload.bin from the running C2. Paths are derived from the
+# checkout location, never a hardcoded user home.
 run: serve
 serve:
-	@if [ ! -d $(PAYLOAD_DIR) ]; then \
-		mkdir -p $(PAYLOAD_DIR); \
-		echo "$(YELLOW)[!] $(PAYLOAD_DIR)/ is empty — run: make payload PE_FILE=...$(RESET)"; \
+	@if [ ! -f $(PAYLOAD_DIR)/payload.bin ]; then \
+		echo "$(YELLOW)[!] $(PAYLOAD_DIR)/payload.bin missing — run: make payload PE_FILE=<target.exe>$(RESET)"; \
+		exit 1; \
 	fi
-	@echo "$(GREEN)[+] Serving $(PAYLOAD_DIR)/ on http://$(SERVER_HOST):$(SERVER_PORT) $(RESET)"
-	@echo "    URL: http://$(SERVER_HOST):$(SERVER_PORT)/payload.bin"
-	@echo "    Press Ctrl+C to stop"
-	@echo "cd $(PAYLOAD_DIR) && python3 -m http.server $(SERVER_PORT) --bind $(SERVER_HOST)"
-	@cd $(PAYLOAD_DIR) && cp payload.bin ../../../sessions/
+	@if [ -d "$(SESSIONS_DIR)" ]; then \
+		cp -v $(PAYLOAD_DIR)/payload.bin "$(SESSIONS_DIR)/payload.bin"; \
+		for exe in $(LOADER_EXES); do \
+			if [ -f "$$exe" ]; then cp -v "$$exe" "$(SESSIONS_DIR)/$$exe"; fi; \
+		done; \
+		echo "$(GREEN)[+] Staged payload + loaders in $(SESSIONS_DIR)/$(RESET)"; \
+		echo "    Serve from LazyOwn: c2_server start --port 4444 --http-port 8080"; \
+		echo "    URL: http://<lhost>:8080/s/payload.bin"; \
+	else \
+		echo "$(YELLOW)[!] LazyOwn sessions/ not found at $(SESSIONS_DIR)$(RESET)"; \
+		echo "    Override with: make serve SESSIONS_DIR=/path/to/LazyOwn/sessions"; \
+	fi
 
 # ── Clean ──────────────────────────────────────────────
 clean:
