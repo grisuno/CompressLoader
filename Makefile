@@ -181,7 +181,8 @@ serve:
 	@echo "$(GREEN)[+] Serving $(PAYLOAD_DIR)/ on http://$(SERVER_HOST):$(SERVER_PORT) $(RESET)"
 	@echo "    URL: http://$(SERVER_HOST):$(SERVER_PORT)/payload.bin"
 	@echo "    Press Ctrl+C to stop"
-	@cd $(PAYLOAD_DIR) && python3 -m http.server $(SERVER_PORT) --bind $(SERVER_HOST)
+	@echo "cd $(PAYLOAD_DIR) && python3 -m http.server $(SERVER_PORT) --bind $(SERVER_HOST)"
+	@cd $(PAYLOAD_DIR) && cp payload.bin ../../../sessions/
 
 # ── Clean ──────────────────────────────────────────────
 clean:
