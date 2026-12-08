@@ -90,7 +90,7 @@ flowchart LR
 
 ### `BitReader`
 
-`struct` | [loader4.c:98](../../loader4.c#L98)
+`struct` | [loader4.c:109](../../loader4.c#L109)
 
 ```c
 typedef struct
@@ -102,7 +102,7 @@ typedef struct
 
 ### `FluctuationMetadata`
 
-`struct` | [loader4.c:287](../../loader4.c#L287)
+`struct` | [loader4.c:298](../../loader4.c#L298)
 
 ```c
 typedef struct
@@ -114,7 +114,7 @@ typedef struct
 
 ### `HookTrampolineBuffers`
 
-`struct` | [loader4.c:295](../../loader4.c#L295)
+`struct` | [loader4.c:306](../../loader4.c#L306)
 
 ```c
 typedef struct
@@ -126,7 +126,7 @@ typedef struct
 
 ### `HookedSleep`
 
-`struct` | [loader4.c:305](../../loader4.c#L305)
+`struct` | [loader4.c:316](../../loader4.c#L316)
 
 ```c
 typedef struct
@@ -138,7 +138,7 @@ typedef struct
 
 ### `DATA`
 
-`struct` | [loader4.c:310](../../loader4.c#L310)
+`struct` | [loader4.c:321](../../loader4.c#L321)
 
 ```c
 typedef struct
@@ -152,7 +152,7 @@ typedef struct
 
 ### `UPTR`
 
-`type_alias` | [loader4.c:276](../../loader4.c#L276)
+`type_alias` | [loader4.c:287](../../loader4.c#L287)
 
 ```c
 typedef UINT64 UPTR;
@@ -166,7 +166,7 @@ typedef UINT64 UPTR;
 
 ### `UPTR`
 
-`type_alias` | [loader4.c:278](../../loader4.c#L278)
+`type_alias` | [loader4.c:289](../../loader4.c#L289)
 
 ```c
 typedef UINT32 UPTR;
@@ -182,7 +182,7 @@ else
 
 ### `deobf`
 
-`function` | [loader4.c:124](../../loader4.c#L124)
+`function` | [loader4.c:135](../../loader4.c#L135)
 
 ```c
 void deobf(const char* src, char* dst, size_t max_len)
@@ -206,7 +206,7 @@ Helper para desofuscar
 
 ### `SetHWBP_NtContinue`
 
-`function` | [loader4.c:132](../../loader4.c#L132)
+`function` | [loader4.c:143](../../loader4.c#L143)
 
 ```c
 BOOL SetHWBP_NtContinue(PVOID targetAddr, DWORD index)
@@ -231,7 +231,7 @@ BOOL SetHWBP_NtContinue(PVOID targetAddr, DWORD index)
 
 ### `lzss_decode_mem`
 
-`function` | [loader4.c:163](../../loader4.c#L163)
+`function` | [loader4.c:174](../../loader4.c#L174)
 
 ```c
 BOOL lzss_decode_mem(const unsigned char* input, size_t input_size, unsigned char** output, size_t* output_size)
@@ -256,7 +256,7 @@ BOOL lzss_decode_mem(const unsigned char* input, size_t input_size, unsigned cha
 
 ### `PatchETW`
 
-`function` | [loader4.c:219](../../loader4.c#L219)
+`function` | [loader4.c:230](../../loader4.c#L230)
 
 ```c
 BOOL PatchETW()
@@ -274,7 +274,7 @@ BOOL PatchETW()
 
 ### `DecryptAES`
 
-`function` | [loader4.c:252](../../loader4.c#L252)
+`function` | [loader4.c:263](../../loader4.c#L263)
 
 ```c
 void DecryptAES(char* data, DWORD* pDataLen, char* key, DWORD keyLen)
@@ -297,7 +297,7 @@ void DecryptAES(char* data, DWORD* pDataLen, char* key, DWORD keyLen)
 
 ### `xor32`
 
-`function` | [loader4.c:355](../../loader4.c#L355)
+`function` | [loader4.c:366](../../loader4.c#L366)
 
 ```c
 void xor32(uint8_t *buf, SIZE_T sz, uint32_t key)
@@ -319,7 +319,7 @@ void xor32(uint8_t *buf, SIZE_T sz, uint32_t key)
 
 ### `isShellcodeThread`
 
-`function` | [loader4.c:362](../../loader4.c#L362)
+`function` | [loader4.c:373](../../loader4.c#L373)
 
 ```c
 bool isShellcodeThread(LPVOID addr)
@@ -341,7 +341,7 @@ bool isShellcodeThread(LPVOID addr)
 
 ### `shellcodeEncryptDecrypt`
 
-`function` | [loader4.c:371](../../loader4.c#L371)
+`function` | [loader4.c:382](../../loader4.c#L382)
 
 ```c
 void shellcodeEncryptDecrypt(LPVOID caller)
@@ -363,7 +363,7 @@ void shellcodeEncryptDecrypt(LPVOID caller)
 
 ### `fastTrampoline`
 
-`function` | [loader4.c:419](../../loader4.c#L419)
+`function` | [loader4.c:430](../../loader4.c#L430)
 
 ```c
 bool fastTrampoline(bool install, BYTE *target, LPVOID jump, HookTrampolineBuffers *b)
@@ -390,7 +390,7 @@ bool fastTrampoline(bool install, BYTE *target, LPVOID jump, HookTrampolineBuffe
 
 ### `VEHHandler`
 
-`function` | [loader4.c:458](../../loader4.c#L458)
+`function` | [loader4.c:469](../../loader4.c#L469)
 
 ```c
 LONG NTAPI VEHHandler(PEXCEPTION_POINTERS xp)
@@ -412,7 +412,7 @@ LONG NTAPI VEHHandler(PEXCEPTION_POINTERS xp)
 
 ### `masqueradeCmdline`
 
-`function` | [loader4.c:476](../../loader4.c#L476)
+`function` | [loader4.c:487](../../loader4.c#L487)
 
 ```c
 void masqueradeCmdline()
@@ -428,7 +428,7 @@ void masqueradeCmdline()
 
 ### `freeargvA`
 
-`function` | [loader4.c:506](../../loader4.c#L506)
+`function` | [loader4.c:517](../../loader4.c#L517)
 
 ```c
 void freeargvA(char** array, int Argc)
@@ -447,7 +447,7 @@ void freeargvA(char** array, int Argc)
 
 ### `freeargvW`
 
-`function` | [loader4.c:514](../../loader4.c#L514)
+`function` | [loader4.c:525](../../loader4.c#L525)
 
 ```c
 void freeargvW(wchar_t** array, int Argc)
@@ -466,7 +466,7 @@ void freeargvW(wchar_t** array, int Argc)
 
 ### `GetNTHeaders`
 
-`function` | [loader4.c:522](../../loader4.c#L522)
+`function` | [loader4.c:533](../../loader4.c#L533)
 
 ```c
 char* GetNTHeaders(char* pe_buffer)
@@ -488,7 +488,7 @@ char* GetNTHeaders(char* pe_buffer)
 
 ### `GetPEDirectory`
 
-`function` | [loader4.c:533](../../loader4.c#L533)
+`function` | [loader4.c:544](../../loader4.c#L544)
 
 ```c
 IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)
@@ -513,7 +513,7 @@ IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)
 
 ### `RepairIAT`
 
-`function` | [loader4.c:542](../../loader4.c#L542)
+`function` | [loader4.c:553](../../loader4.c#L553)
 
 ```c
 BOOL RepairIAT(PVOID modulePtr)
@@ -537,7 +537,7 @@ BOOL RepairIAT(PVOID modulePtr)
 
 ### `hookGetCommandLineA`
 
-`function` | [loader4.c:594](../../loader4.c#L594)
+`function` | [loader4.c:605](../../loader4.c#L605)
 
 ```c
 LPSTR hookGetCommandLineA()
@@ -553,7 +553,7 @@ Hooks
 
 ### `hookGetCommandLineW`
 
-`function` | [loader4.c:595](../../loader4.c#L595)
+`function` | [loader4.c:606](../../loader4.c#L606)
 
 ```c
 LPWSTR hookGetCommandLineW()
@@ -567,7 +567,7 @@ LPWSTR hookGetCommandLineW()
 
 ### `hook__p___argv`
 
-`function` | [loader4.c:596](../../loader4.c#L596)
+`function` | [loader4.c:607](../../loader4.c#L607)
 
 ```c
 char*** __cdecl hook__p___argv(void)
@@ -581,7 +581,7 @@ char*** __cdecl hook__p___argv(void)
 
 ### `hook__p___wargv`
 
-`function` | [loader4.c:597](../../loader4.c#L597)
+`function` | [loader4.c:608](../../loader4.c#L608)
 
 ```c
 wchar_t*** __cdecl hook__p___wargv(void)
@@ -595,7 +595,7 @@ wchar_t*** __cdecl hook__p___wargv(void)
 
 ### `hook__p___argc`
 
-`function` | [loader4.c:598](../../loader4.c#L598)
+`function` | [loader4.c:609](../../loader4.c#L609)
 
 ```c
 int* __cdecl hook__p___argc(void)
@@ -609,7 +609,7 @@ int* __cdecl hook__p___argc(void)
 
 ### `hook__getmainargs`
 
-`function` | [loader4.c:599](../../loader4.c#L599)
+`function` | [loader4.c:610](../../loader4.c#L610)
 
 ```c
 int hook__getmainargs(int* _Argc, char*** _Argv, char*** _Env, int _useless_, void* _useless)
@@ -633,7 +633,7 @@ int hook__getmainargs(int* _Argc, char*** _Argv, char*** _Env, int _useless_, vo
 
 ### `hook__wgetmainargs`
 
-`function` | [loader4.c:602](../../loader4.c#L602)
+`function` | [loader4.c:613](../../loader4.c#L613)
 
 ```c
 int hook__wgetmainargs(int* _Argc, wchar_t*** _Argv, wchar_t*** _Env, int _useless_, void* _useless)
@@ -657,7 +657,7 @@ int hook__wgetmainargs(int* _Argc, wchar_t*** _Argv, wchar_t*** _Env, int _usele
 
 ### `hookexit`
 
-`function` | [loader4.c:605](../../loader4.c#L605)
+`function` | [loader4.c:616](../../loader4.c#L616)
 
 ```c
 int __cdecl hookexit(int status)
@@ -677,7 +677,7 @@ int __cdecl hookexit(int status)
 
 ### `hookExitProcess`
 
-`function` | [loader4.c:609](../../loader4.c#L609)
+`function` | [loader4.c:620](../../loader4.c#L620)
 
 ```c
 void __stdcall hookExitProcess(UINT statuscode)
@@ -697,7 +697,7 @@ void __stdcall hookExitProcess(UINT statuscode)
 
 ### `RunPE`
 
-`function` | [loader4.c:613](../../loader4.c#L613)
+`function` | [loader4.c:624](../../loader4.c#L624)
 
 ```c
 DWORD WINAPI RunPE(LPVOID lpParameter)
@@ -717,7 +717,7 @@ DWORD WINAPI RunPE(LPVOID lpParameter)
 
 ### `PELoader`
 
-`function` | [loader4.c:619](../../loader4.c#L619)
+`function` | [loader4.c:630](../../loader4.c#L630)
 
 ```c
 void PELoader(char* data, DWORD datasize)
@@ -740,7 +740,7 @@ void PELoader(char* data, DWORD datasize)
 
 ### `anti_analysis`
 
-`function` | [loader4.c:724](../../loader4.c#L724)
+`function` | [loader4.c:735](../../loader4.c#L735)
 
 ```c
 BOOL anti_analysis()
@@ -756,7 +756,7 @@ BOOL anti_analysis()
 
 ### `selfDestruct`
 
-`function` | [loader4.c:754](../../loader4.c#L754)
+`function` | [loader4.c:765](../../loader4.c#L765)
 
 ```c
 void selfDestruct()
@@ -772,7 +772,7 @@ void selfDestruct()
 
 ### `getNtdll`
 
-`function` | [loader4.c:781](../../loader4.c#L781)
+`function` | [loader4.c:792](../../loader4.c#L792)
 
 ```c
 LPVOID getNtdll()
@@ -792,7 +792,7 @@ LPVOID getNtdll()
 
 ### `Unhook`
 
-`function` | [loader4.c:819](../../loader4.c#L819)
+`function` | [loader4.c:830](../../loader4.c#L830)
 
 ```c
 BOOL Unhook(LPVOID cleanNtdll)
@@ -816,7 +816,7 @@ BOOL Unhook(LPVOID cleanNtdll)
 
 ### `GetData`
 
-`function` | [loader4.c:845](../../loader4.c#L845)
+`function` | [loader4.c:856](../../loader4.c#L856)
 
 ```c
 DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)
@@ -842,7 +842,7 @@ DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)
 
 ### `main`
 
-`function` | [loader4.c:913](../../loader4.c#L913)
+`function` | [loader4.c:964](../../loader4.c#L964)
 
 ```c
 int main(int argc, char** argv)
@@ -917,7 +917,7 @@ int main(int argc, char** argv)
 
 ### `NT_SUCCESS`
 
-`macro` | [loader4.c:55](../../loader4.c#L55)
+`macro` | [loader4.c:66](../../loader4.c#L66)
 
 ```c
 #define NT_SUCCESS(Status)
@@ -931,7 +931,7 @@ int main(int argc, char** argv)
 
 ### `NtCurrentThread`
 
-`macro` | [loader4.c:58](../../loader4.c#L58)
+`macro` | [loader4.c:69](../../loader4.c#L69)
 
 ```c
 #define NtCurrentThread()
@@ -943,7 +943,7 @@ int main(int argc, char** argv)
 
 ### `NtCurrentProcess`
 
-`macro` | [loader4.c:59](../../loader4.c#L59)
+`macro` | [loader4.c:70](../../loader4.c#L70)
 
 ```c
 #define NtCurrentProcess()
@@ -957,7 +957,7 @@ int main(int argc, char** argv)
 
 ### `EI`
 
-`macro` | [loader4.c:62](../../loader4.c#L62)
+`macro` | [loader4.c:73](../../loader4.c#L73)
 
 ```c
 #define EI
@@ -971,7 +971,7 @@ int main(int argc, char** argv)
 
 ### `EJ`
 
-`macro` | [loader4.c:63](../../loader4.c#L63)
+`macro` | [loader4.c:74](../../loader4.c#L74)
 
 ```c
 #define EJ
@@ -983,7 +983,7 @@ int main(int argc, char** argv)
 
 ### `P`
 
-`macro` | [loader4.c:64](../../loader4.c#L64)
+`macro` | [loader4.c:75](../../loader4.c#L75)
 
 ```c
 #define P
@@ -995,7 +995,7 @@ int main(int argc, char** argv)
 
 ### `N`
 
-`macro` | [loader4.c:65](../../loader4.c#L65)
+`macro` | [loader4.c:76](../../loader4.c#L76)
 
 ```c
 #define N
@@ -1007,7 +1007,7 @@ int main(int argc, char** argv)
 
 ### `F`
 
-`macro` | [loader4.c:66](../../loader4.c#L66)
+`macro` | [loader4.c:77](../../loader4.c#L77)
 
 ```c
 #define F
@@ -1019,7 +1019,7 @@ int main(int argc, char** argv)
 
 ### `OBFUSCATE_KEY`
 
-`macro` | [loader4.c:69](../../loader4.c#L69)
+`macro` | [loader4.c:80](../../loader4.c#L80)
 
 ```c
 #define OBFUSCATE_KEY
@@ -1033,7 +1033,7 @@ int main(int argc, char** argv)
 
 ### `OBFSTR`
 
-`macro` | [loader4.c:72](../../loader4.c#L72)
+`macro` | [loader4.c:83](../../loader4.c#L83)
 
 ```c
 #define OBFSTR(str)
@@ -1047,7 +1047,7 @@ Macro para ofuscar strings en compile-time
 
 ### `OBFSTRW`
 
-`macro` | [loader4.c:85](../../loader4.c#L85)
+`macro` | [loader4.c:96](../../loader4.c#L96)
 
 ```c
 #define OBFSTRW(str)
@@ -1061,7 +1061,7 @@ Helper para wchar_t
 
 ### `log`
 
-`macro` | [loader4.c:327](../../loader4.c#L327)
+`macro` | [loader4.c:338](../../loader4.c#L338)
 
 ```c
 #define log(...)

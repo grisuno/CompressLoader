@@ -4,7 +4,10 @@ import os
 import hashlib
 import struct
 from os import urandom
-from Crypto.Cipher import AES
+try:
+    from Crypto.Cipher import AES
+except ImportError:
+    from Cryptodome.Cipher import AES
 
 def AESencrypt(plaintext, key):
     pad_len = 16 - (len(plaintext) % 16)

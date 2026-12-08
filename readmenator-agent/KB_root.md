@@ -89,9 +89,9 @@ Pages: [KB_root.md](KB_root.md), [KB_root_p2.md](KB_root_p2.md)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `AESencrypt` (function, line 9) `def AESencrypt(plaintext, key)`
-  - `change_ext` (function, line 19) `def change_ext(filename, new_ext)`
-  - `main` (function, line 24) `def main()`
+  - `AESencrypt` (function, line 12) `def AESencrypt(plaintext, key)`
+  - `change_ext` (function, line 22) `def change_ext(filename, new_ext)`
+  - `main` (function, line 27) `def main()`
 
 ## install.sh
 - Layer: utility
@@ -271,67 +271,68 @@ Pages: [KB_root.md](KB_root.md), [KB_root_p2.md](KB_root_p2.md)
 - Layer: utility
 - Language: c
 - Symbols:
-  - `BitReader` (struct, line 98)
-  - `FluctuationMetadata` (struct, line 287)
-  - `HookTrampolineBuffers` (struct, line 295)
-  - `HookedSleep` (struct, line 305)
-  - `DATA` (struct, line 310)
-  - `UPTR` (type_alias, line 276) `typedef UINT64 UPTR;`
-  - `UPTR` (type_alias, line 278) `typedef UINT32 UPTR;`
-  - `read_bit` (function, line 104) `static int read_bit(BitReader* br)`
-  - `read_bits` (function, line 113) `static int read_bits(BitReader* br, int n)`
-  - `deobf` (function, line 124) `void deobf(const char* src, char* dst, size_t max_len)`
-  - `SetHWBP_NtContinue` (function, line 132) `BOOL SetHWBP_NtContinue(PVOID targetAddr, DWORD index)`
-  - `lzss_decode_mem` (function, line 163) `BOOL lzss_decode_mem(const unsigned char* input, size_t input_size, unsigned char** output, size_...`
-  - `PatchETW` (function, line 219) `BOOL PatchETW()`
-  - `DecryptAES` (function, line 252) `void DecryptAES(char* data, DWORD* pDataLen, char* key, DWORD keyLen)`
-  - `get_return_address` (function, line 351) `static inline UPTR get_return_address(void)`
-  - `xor32` (function, line 355) `void xor32(uint8_t *buf, SIZE_T sz, uint32_t key)`
-  - `isShellcodeThread` (function, line 362) `bool isShellcodeThread(LPVOID addr)`
-  - `shellcodeEncryptDecrypt` (function, line 371) `void shellcodeEncryptDecrypt(LPVOID caller)`
-  - `MySleep` (function, line 405) `static void WINAPI MySleep(DWORD ms)`
-  - `fastTrampoline` (function, line 419) `bool fastTrampoline(bool install, BYTE *target, LPVOID jump, HookTrampolineBuffers *b)`
-  - `VEHHandler` (function, line 458) `LONG NTAPI VEHHandler(PEXCEPTION_POINTERS xp)`
-  - `masqueradeCmdline` (function, line 476) `void masqueradeCmdline()`
-  - `freeargvA` (function, line 506) `void freeargvA(char** array, int Argc)`
-  - `freeargvW` (function, line 514) `void freeargvW(wchar_t** array, int Argc)`
-  - `GetNTHeaders` (function, line 522) `char* GetNTHeaders(char* pe_buffer)`
-  - `GetPEDirectory` (function, line 533) `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)`
-  - `RepairIAT` (function, line 542) `BOOL RepairIAT(PVOID modulePtr)`
-  - `hookGetCommandLineA` (function, line 594) `LPSTR hookGetCommandLineA()`
-  - `hookGetCommandLineW` (function, line 595) `LPWSTR hookGetCommandLineW()`
-  - `hook__p___argv` (function, line 596) `char*** __cdecl hook__p___argv(void)`
-  - `hook__p___wargv` (function, line 597) `wchar_t*** __cdecl hook__p___wargv(void)`
-  - `hook__p___argc` (function, line 598) `int* __cdecl hook__p___argc(void)`
-  - `hook__getmainargs` (function, line 599) `int hook__getmainargs(int* _Argc, char*** _Argv, char*** _Env, int _useless_, void* _useless)`
-  - `hook__wgetmainargs` (function, line 602) `int hook__wgetmainargs(int* _Argc, wchar_t*** _Argv, wchar_t*** _Env, int _useless_, void* _useless)`
-  - `hookexit` (function, line 605) `int __cdecl hookexit(int status)`
-  - `hookExitProcess` (function, line 609) `void __stdcall hookExitProcess(UINT statuscode)`
-  - `RunPE` (function, line 613) `DWORD WINAPI RunPE(LPVOID lpParameter)`
-  - `PELoader` (function, line 619) `void PELoader(char* data, DWORD datasize)`
-  - `aa_flag` (function, line 714) `static int aa_flag(const char* name)`
-  - `anti_analysis` (function, line 724) `BOOL anti_analysis()`
-  - `selfDestruct` (function, line 754) `void selfDestruct()`
-  - `getNtdll` (function, line 781) `LPVOID getNtdll()`
-  - `Unhook` (function, line 819) `BOOL Unhook(LPVOID cleanNtdll)`
-  - `GetData` (function, line 845) `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
-  - `main` (function, line 913) `int main(int argc, char** argv)`
+  - `BitReader` (struct, line 109)
+  - `FluctuationMetadata` (struct, line 298)
+  - `HookTrampolineBuffers` (struct, line 306)
+  - `HookedSleep` (struct, line 316)
+  - `DATA` (struct, line 321)
+  - `UPTR` (type_alias, line 287) `typedef UINT64 UPTR;`
+  - `UPTR` (type_alias, line 289) `typedef UINT32 UPTR;`
+  - `read_bit` (function, line 115) `static int read_bit(BitReader* br)`
+  - `read_bits` (function, line 124) `static int read_bits(BitReader* br, int n)`
+  - `deobf` (function, line 135) `void deobf(const char* src, char* dst, size_t max_len)`
+  - `SetHWBP_NtContinue` (function, line 143) `BOOL SetHWBP_NtContinue(PVOID targetAddr, DWORD index)`
+  - `lzss_decode_mem` (function, line 174) `BOOL lzss_decode_mem(const unsigned char* input, size_t input_size, unsigned char** output, size_...`
+  - `PatchETW` (function, line 230) `BOOL PatchETW()`
+  - `DecryptAES` (function, line 263) `void DecryptAES(char* data, DWORD* pDataLen, char* key, DWORD keyLen)`
+  - `get_return_address` (function, line 362) `static inline UPTR get_return_address(void)`
+  - `xor32` (function, line 366) `void xor32(uint8_t *buf, SIZE_T sz, uint32_t key)`
+  - `isShellcodeThread` (function, line 373) `bool isShellcodeThread(LPVOID addr)`
+  - `shellcodeEncryptDecrypt` (function, line 382) `void shellcodeEncryptDecrypt(LPVOID caller)`
+  - `MySleep` (function, line 416) `static void WINAPI MySleep(DWORD ms)`
+  - `fastTrampoline` (function, line 430) `bool fastTrampoline(bool install, BYTE *target, LPVOID jump, HookTrampolineBuffers *b)`
+  - `VEHHandler` (function, line 469) `LONG NTAPI VEHHandler(PEXCEPTION_POINTERS xp)`
+  - `masqueradeCmdline` (function, line 487) `void masqueradeCmdline()`
+  - `freeargvA` (function, line 517) `void freeargvA(char** array, int Argc)`
+  - `freeargvW` (function, line 525) `void freeargvW(wchar_t** array, int Argc)`
+  - `GetNTHeaders` (function, line 533) `char* GetNTHeaders(char* pe_buffer)`
+  - `GetPEDirectory` (function, line 544) `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)`
+  - `RepairIAT` (function, line 553) `BOOL RepairIAT(PVOID modulePtr)`
+  - `hookGetCommandLineA` (function, line 605) `LPSTR hookGetCommandLineA()`
+  - `hookGetCommandLineW` (function, line 606) `LPWSTR hookGetCommandLineW()`
+  - `hook__p___argv` (function, line 607) `char*** __cdecl hook__p___argv(void)`
+  - `hook__p___wargv` (function, line 608) `wchar_t*** __cdecl hook__p___wargv(void)`
+  - `hook__p___argc` (function, line 609) `int* __cdecl hook__p___argc(void)`
+  - `hook__getmainargs` (function, line 610) `int hook__getmainargs(int* _Argc, char*** _Argv, char*** _Env, int _useless_, void* _useless)`
+  - `hook__wgetmainargs` (function, line 613) `int hook__wgetmainargs(int* _Argc, wchar_t*** _Argv, wchar_t*** _Env, int _useless_, void* _useless)`
+  - `hookexit` (function, line 616) `int __cdecl hookexit(int status)`
+  - `hookExitProcess` (function, line 620) `void __stdcall hookExitProcess(UINT statuscode)`
+  - `RunPE` (function, line 624) `DWORD WINAPI RunPE(LPVOID lpParameter)`
+  - `PELoader` (function, line 630) `void PELoader(char* data, DWORD datasize)`
+  - `aa_flag` (function, line 725) `static int aa_flag(const char* name)`
+  - `anti_analysis` (function, line 735) `BOOL anti_analysis()`
+  - `selfDestruct` (function, line 765) `void selfDestruct()`
+  - `getNtdll` (function, line 792) `LPVOID getNtdll()`
+  - `Unhook` (function, line 830) `BOOL Unhook(LPVOID cleanNtdll)`
+  - `GetData` (function, line 856) `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
+  - `lz_relaunch_detached` (function, line 932) `static BOOL lz_relaunch_detached(void)`
+  - `main` (function, line 964) `int main(int argc, char** argv)`
   - `_CRT_RAND_S` (macro, line 16) `#define _CRT_RAND_S`
   - `WIN32_LEAN_AND_MEAN` (macro, line 17) `#define WIN32_LEAN_AND_MEAN`
   - `XK` (macro, line 42) `#define XK`
   - `_CRT_SECURE_NO_WARNINGS` (macro, line 52) `#define _CRT_SECURE_NO_WARNINGS`
-  - `NT_SUCCESS` (macro, line 55) `#define NT_SUCCESS(Status)`
-  - `NtCurrentThread` (macro, line 58) `#define NtCurrentThread()`
-  - `NtCurrentProcess` (macro, line 59) `#define NtCurrentProcess()`
-  - `EI` (macro, line 62) `#define EI`
-  - `EJ` (macro, line 63) `#define EJ`
-  - `P` (macro, line 64) `#define P`
-  - `N` (macro, line 65) `#define N`
-  - `F` (macro, line 66) `#define F`
-  - `OBFUSCATE_KEY` (macro, line 69) `#define OBFUSCATE_KEY`
-  - `OBFSTR` (macro, line 72) `#define OBFSTR(str)`
-  - `OBFSTRW` (macro, line 85) `#define OBFSTRW(str)`
-  - `log` (macro, line 327) `#define log(...)`
+  - `NT_SUCCESS` (macro, line 66) `#define NT_SUCCESS(Status)`
+  - `NtCurrentThread` (macro, line 69) `#define NtCurrentThread()`
+  - `NtCurrentProcess` (macro, line 70) `#define NtCurrentProcess()`
+  - `EI` (macro, line 73) `#define EI`
+  - `EJ` (macro, line 74) `#define EJ`
+  - `P` (macro, line 75) `#define P`
+  - `N` (macro, line 76) `#define N`
+  - `F` (macro, line 77) `#define F`
+  - `OBFUSCATE_KEY` (macro, line 80) `#define OBFUSCATE_KEY`
+  - `OBFSTR` (macro, line 83) `#define OBFSTR(str)`
+  - `OBFSTRW` (macro, line 96) `#define OBFSTRW(str)`
+  - `log` (macro, line 338) `#define log(...)`
 
 ## loader5.c
 - Doc: EXEC_CTX: Estructuras para ejecución y fluctuación

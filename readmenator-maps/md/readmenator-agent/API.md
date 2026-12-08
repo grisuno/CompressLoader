@@ -43,9 +43,9 @@ Imported by: `aes.c`
 - `AES_CTR_xcrypt_buffer` (function) `aes.h:58` `void AES_CTR_xcrypt_buffer(struct AES_ctx* ctx, uint8_t* buf, size_t length);` -- if defined(CTR) && (CTR == 1)
 
 ## crypter.py
-- `AESencrypt` (function) `crypter.py:9` `def AESencrypt(plaintext, key)`
-- `change_ext` (function) `crypter.py:19` `def change_ext(filename, new_ext)` -- Reemplaza la extensión del archivo por una nueva (sin el punto).
-- `main` (function) `crypter.py:24` `def main()`
+- `AESencrypt` (function) `crypter.py:12` `def AESencrypt(plaintext, key)`
+- `change_ext` (function) `crypter.py:22` `def change_ext(filename, new_ext)` -- Reemplaza la extensión del archivo por una nueva (sin el punto).
+- `main` (function) `crypter.py:27` `def main()`
 
 ## loader.c
 - `read_bit` (function) `loader.c:64` `static int read_bit(BitReader* br)`
@@ -146,44 +146,45 @@ Imported by: `aes.c`
 - `main` (function) `loader3.c:757` `int main(int argc, char** argv)`
 
 ## loader4.c
-- `read_bit` (function) `loader4.c:104` `static int read_bit(BitReader* br)`
-- `read_bits` (function) `loader4.c:113` `static int read_bits(BitReader* br, int n)`
-- `deobf` (function) `loader4.c:124` `void deobf(const char* src, char* dst, size_t max_len)` -- Helper para desofuscar
-- `SetHWBP_NtContinue` (function) `loader4.c:132` `BOOL SetHWBP_NtContinue(PVOID targetAddr, DWORD index)`
-- `lzss_decode_mem` (function) `loader4.c:163` `BOOL lzss_decode_mem(const unsigned char* input, size_t input_size, unsigned char** output, size_...`
-- `PatchETW` (function) `loader4.c:219` `BOOL PatchETW()`
-- `DecryptAES` (function) `loader4.c:252` `void DecryptAES(char* data, DWORD* pDataLen, char* key, DWORD keyLen)`
-- `get_return_address` (function) `loader4.c:351` `static inline UPTR get_return_address(void)`
-- `xor32` (function) `loader4.c:355` `void xor32(uint8_t *buf, SIZE_T sz, uint32_t key)`
-- `isShellcodeThread` (function) `loader4.c:362` `bool isShellcodeThread(LPVOID addr)`
-- `shellcodeEncryptDecrypt` (function) `loader4.c:371` `void shellcodeEncryptDecrypt(LPVOID caller)`
-- `MySleep` (function) `loader4.c:405` `static void WINAPI MySleep(DWORD ms)`
-- `fastTrampoline` (function) `loader4.c:419` `bool fastTrampoline(bool install, BYTE *target, LPVOID jump, HookTrampolineBuffers *b)`
-- `VEHHandler` (function) `loader4.c:458` `LONG NTAPI VEHHandler(PEXCEPTION_POINTERS xp)`
-- `masqueradeCmdline` (function) `loader4.c:476` `void masqueradeCmdline()`
-- `freeargvA` (function) `loader4.c:506` `void freeargvA(char** array, int Argc)`
-- `freeargvW` (function) `loader4.c:514` `void freeargvW(wchar_t** array, int Argc)`
-- `GetNTHeaders` (function) `loader4.c:522` `char* GetNTHeaders(char* pe_buffer)`
-- `GetPEDirectory` (function) `loader4.c:533` `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)`
-- `RepairIAT` (function) `loader4.c:542` `BOOL RepairIAT(PVOID modulePtr)`
-- `hookGetCommandLineA` (function) `loader4.c:594` `LPSTR hookGetCommandLineA()` -- Hooks
-- `hookGetCommandLineW` (function) `loader4.c:595` `LPWSTR hookGetCommandLineW()`
-- `hook__p___argv` (function) `loader4.c:596` `char*** __cdecl hook__p___argv(void)`
-- `hook__p___wargv` (function) `loader4.c:597` `wchar_t*** __cdecl hook__p___wargv(void)`
-- `hook__p___argc` (function) `loader4.c:598` `int* __cdecl hook__p___argc(void)`
-- `hook__getmainargs` (function) `loader4.c:599` `int hook__getmainargs(int* _Argc, char*** _Argv, char*** _Env, int _useless_, void* _useless)`
-- `hook__wgetmainargs` (function) `loader4.c:602` `int hook__wgetmainargs(int* _Argc, wchar_t*** _Argv, wchar_t*** _Env, int _useless_, void* _useless)`
-- `hookexit` (function) `loader4.c:605` `int __cdecl hookexit(int status)`
-- `hookExitProcess` (function) `loader4.c:609` `void __stdcall hookExitProcess(UINT statuscode)`
-- `RunPE` (function) `loader4.c:613` `DWORD WINAPI RunPE(LPVOID lpParameter)`
-- `PELoader` (function) `loader4.c:619` `void PELoader(char* data, DWORD datasize)`
-- `aa_flag` (function) `loader4.c:714` `static int aa_flag(const char* name)`
-- `anti_analysis` (function) `loader4.c:724` `BOOL anti_analysis()`
-- `selfDestruct` (function) `loader4.c:754` `void selfDestruct()`
-- `getNtdll` (function) `loader4.c:781` `LPVOID getNtdll()`
-- `Unhook` (function) `loader4.c:819` `BOOL Unhook(LPVOID cleanNtdll)`
-- `GetData` (function) `loader4.c:845` `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
-- `main` (function) `loader4.c:913` `int main(int argc, char** argv)`
+- `read_bit` (function) `loader4.c:115` `static int read_bit(BitReader* br)`
+- `read_bits` (function) `loader4.c:124` `static int read_bits(BitReader* br, int n)`
+- `deobf` (function) `loader4.c:135` `void deobf(const char* src, char* dst, size_t max_len)` -- Helper para desofuscar
+- `SetHWBP_NtContinue` (function) `loader4.c:143` `BOOL SetHWBP_NtContinue(PVOID targetAddr, DWORD index)`
+- `lzss_decode_mem` (function) `loader4.c:174` `BOOL lzss_decode_mem(const unsigned char* input, size_t input_size, unsigned char** output, size_...`
+- `PatchETW` (function) `loader4.c:230` `BOOL PatchETW()`
+- `DecryptAES` (function) `loader4.c:263` `void DecryptAES(char* data, DWORD* pDataLen, char* key, DWORD keyLen)`
+- `get_return_address` (function) `loader4.c:362` `static inline UPTR get_return_address(void)`
+- `xor32` (function) `loader4.c:366` `void xor32(uint8_t *buf, SIZE_T sz, uint32_t key)`
+- `isShellcodeThread` (function) `loader4.c:373` `bool isShellcodeThread(LPVOID addr)`
+- `shellcodeEncryptDecrypt` (function) `loader4.c:382` `void shellcodeEncryptDecrypt(LPVOID caller)`
+- `MySleep` (function) `loader4.c:416` `static void WINAPI MySleep(DWORD ms)`
+- `fastTrampoline` (function) `loader4.c:430` `bool fastTrampoline(bool install, BYTE *target, LPVOID jump, HookTrampolineBuffers *b)`
+- `VEHHandler` (function) `loader4.c:469` `LONG NTAPI VEHHandler(PEXCEPTION_POINTERS xp)`
+- `masqueradeCmdline` (function) `loader4.c:487` `void masqueradeCmdline()`
+- `freeargvA` (function) `loader4.c:517` `void freeargvA(char** array, int Argc)`
+- `freeargvW` (function) `loader4.c:525` `void freeargvW(wchar_t** array, int Argc)`
+- `GetNTHeaders` (function) `loader4.c:533` `char* GetNTHeaders(char* pe_buffer)`
+- `GetPEDirectory` (function) `loader4.c:544` `IMAGE_DATA_DIRECTORY* GetPEDirectory(PVOID pe_buffer, size_t dir_id)`
+- `RepairIAT` (function) `loader4.c:553` `BOOL RepairIAT(PVOID modulePtr)`
+- `hookGetCommandLineA` (function) `loader4.c:605` `LPSTR hookGetCommandLineA()` -- Hooks
+- `hookGetCommandLineW` (function) `loader4.c:606` `LPWSTR hookGetCommandLineW()`
+- `hook__p___argv` (function) `loader4.c:607` `char*** __cdecl hook__p___argv(void)`
+- `hook__p___wargv` (function) `loader4.c:608` `wchar_t*** __cdecl hook__p___wargv(void)`
+- `hook__p___argc` (function) `loader4.c:609` `int* __cdecl hook__p___argc(void)`
+- `hook__getmainargs` (function) `loader4.c:610` `int hook__getmainargs(int* _Argc, char*** _Argv, char*** _Env, int _useless_, void* _useless)`
+- `hook__wgetmainargs` (function) `loader4.c:613` `int hook__wgetmainargs(int* _Argc, wchar_t*** _Argv, wchar_t*** _Env, int _useless_, void* _useless)`
+- `hookexit` (function) `loader4.c:616` `int __cdecl hookexit(int status)`
+- `hookExitProcess` (function) `loader4.c:620` `void __stdcall hookExitProcess(UINT statuscode)`
+- `RunPE` (function) `loader4.c:624` `DWORD WINAPI RunPE(LPVOID lpParameter)`
+- `PELoader` (function) `loader4.c:630` `void PELoader(char* data, DWORD datasize)`
+- `aa_flag` (function) `loader4.c:725` `static int aa_flag(const char* name)`
+- `anti_analysis` (function) `loader4.c:735` `BOOL anti_analysis()`
+- `selfDestruct` (function) `loader4.c:765` `void selfDestruct()`
+- `getNtdll` (function) `loader4.c:792` `LPVOID getNtdll()`
+- `Unhook` (function) `loader4.c:830` `BOOL Unhook(LPVOID cleanNtdll)`
+- `GetData` (function) `loader4.c:856` `DATA GetData(wchar_t* whost, DWORD port, wchar_t* wresource)`
+- `lz_relaunch_detached` (function) `loader4.c:932` `static BOOL lz_relaunch_detached(void)`
+- `main` (function) `loader4.c:964` `int main(int argc, char** argv)`
 
 ## loader5.c
 Depends on: `lz4.h`

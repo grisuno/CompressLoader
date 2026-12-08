@@ -10,7 +10,7 @@
 | `loader.c` | hookGetCommandLineW: Implementación de hooks | root | 43 | 0 |
 | `loader2.c` | === DECLARACIONES DE HOOKS === | root | 53 | 0 |
 | `loader3.c` | hookGetCommandLineA: Hooks | root | 53 | 0 |
-| `loader4.c` | deobf: Helper para desofuscar | root | 61 | 0 |
+| `loader4.c` | deobf: Helper para desofuscar | root | 62 | 0 |
 | `loader5.c` | EXEC_CTX: Estructuras para ejecución y fluctuación | root | 65 | 0 |
 | `loader6.c` | EXEC_CTX: Estructuras para ejecución y fluctuación | root | 65 | 0 |
 | `lz4.c` | - | root | 28 | 0 |

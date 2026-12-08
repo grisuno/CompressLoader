@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 11 file(s) rooted at `root` with dominant language c (cohesion 0.00). Central symbols: `12`, `AESencrypt`, `BitReader`, `DATA`, `DecryptAES`, `EI`, `EJ`, `F`. Core file: `loader4.c` (61 symbols). Documented purpose: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación: xx/xx/xxxx Licencia: GPL v3  Descripción:.
+This community groups 11 file(s) rooted at `root` with dominant language c (cohesion 0.00). Central symbols: `12`, `AESencrypt`, `BitReader`, `DATA`, `DecryptAES`, `EI`, `EJ`, `F`. Core file: `loader4.c` (62 symbols). Documented purpose: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación: xx/xx/xxxx Licencia: GPL v3  Descripción:.
 
 ## Files
 
@@ -16,7 +16,7 @@ This community groups 11 file(s) rooted at `root` with dominant language c (cohe
 | `loader.c` | c | utility | 43 | no |
 | `loader2.c` | c | utility | 53 | yes |
 | `loader3.c` | c | utility | 53 | no |
-| `loader4.c` | c | utility | 61 | no |
+| `loader4.c` | c | utility | 62 | no |
 | `lzss.c` | c | utility | 14 | yes |
 | `pack.c` | c | utility | 3 | yes |
 | `test.c` | c | testing | 3 | yes |
@@ -24,9 +24,9 @@ This community groups 11 file(s) rooted at `root` with dominant language c (cohe
 
 ## Key Symbols
 
-- `AESencrypt` (function, `crypter.py:9`) `def AESencrypt(plaintext, key)`
-- `change_ext` (function, `crypter.py:19`) `def change_ext(filename, new_ext)` - Reemplaza la extensión del archivo por una nueva (sin el punto).
-- `main` (function, `crypter.py:24`) `def main()`
+- `AESencrypt` (function, `crypter.py:12`) `def AESencrypt(plaintext, key)`
+- `change_ext` (function, `crypter.py:22`) `def change_ext(filename, new_ext)` - Reemplaza la extensión del archivo por una nueva (sin el punto).
+- `main` (function, `crypter.py:27`) `def main()`
 - `_CRT_RAND_S` (macro, `loader.c:19`) `#define _CRT_RAND_S`
 - `NT_SUCCESS` (macro, `loader.c:30`) `#define NT_SUCCESS(Status)`
 - `NtCurrentThread` (macro, `loader.c:33`) `#define NtCurrentThread()`
@@ -63,7 +63,7 @@ This community groups 11 file(s) rooted at `root` with dominant language c (cohe
 ## Connections
 
 - [INFERRED] shares_context community 0 <-> 2 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (root: loader5) and community 2 (orphans).
-- [INFERRED] shares_context community 1 <-> 2 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 1 (root: aes) and community 2 (orphans).
+- [INFERRED] shares_context community 1 <-> 2 (strength 0.5): Inferred shared context (layer utility) with no import path between community 1 (root: aes) and community 2 (orphans).
 
 ## Risks
 
@@ -73,8 +73,8 @@ This community groups 11 file(s) rooted at `root` with dominant language c (cohe
 - [dataflow UNCHECKED_ALLOC] `loader2.c:770` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] `loader3.c:809` `main` `whost`: Result of allocator stored in `whost` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] `loader3.c:812` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `loader4.c:972` `main` `whost`: Result of allocator stored in `whost` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] `loader4.c:975` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `loader4.c:1024` `main` `whost`: Result of allocator stored in `whost` is never checked against NULL.
+- [dataflow UNCHECKED_ALLOC] `loader4.c:1027` `main` `wresource`: Result of allocator stored in `wresource` is never checked against NULL.
 
 ## Open Questions
 

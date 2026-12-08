@@ -72,7 +72,7 @@ config:
 	@which $(CC)       >/dev/null 2>&1 || (echo "$(RED)[-] gcc not found — install build-essential$(RESET)" && exit 1)
 	@which $(MINGW)    >/dev/null 2>&1 || (echo "$(YELLOW)[!] mingw-w64 not found — run: sudo apt install mingw-w64$(RESET)")
 	@which python3     >/dev/null 2>&1 || (echo "$(RED)[-] python3 not found$(RESET)" && exit 1)
-	@python3 -c 'import Crypto' >/dev/null 2>&1 || (echo "$(YELLOW)[!] pycryptodome missing — run: pip install -r requirements.txt$(RESET)")
+	@python3 -c 'import Crypto' >/dev/null 2>&1 || python3 -c 'import Cryptodome' >/dev/null 2>&1 || (echo "$(YELLOW)[!] pycryptodome/pycryptodomex missing — run: pip install -r requirements.txt$(RESET)")
 	@echo "$(GREEN)[+] Dependencies checked$(RESET)"
 
 # ── LZSS tools (Linux native) ──────────────────────────
@@ -143,10 +143,14 @@ payload: pack-tools
 	@echo "$(YELLOW)[*] PE file: $(PE_FILE) ($$(stat -c%s $(PE_FILE) 2>/dev/null || echo '?') bytes)$(RESET)"
 	@mkdir -p $(PAYLOAD_DIR)
 	@echo "$(YELLOW)[*] Building payload with crypter.py...$(RESET)"
-	@python3 crypter.py "$(PE_FILE)" 2>&1 | sed 's/^/  /'
+	@rm -f payload.bin; \
+	python3 crypter.py "$(PE_FILE)" > /tmp/cl_crypter.$$$$ 2>&1 || { sed 's/^/  /' /tmp/cl_crypter.$$$$; rm -f /tmp/cl_crypter.$$$$; echo "$(RED)[-] crypter failed — refusing to stage a stale payload$(RESET)"; exit 1; }; \
+	sed 's/^/  /' /tmp/cl_crypter.$$$$; rm -f /tmp/cl_crypter.$$$$
 	@if [ -f payload.bin ]; then \
 		mv payload.bin $(PAYLOAD_DIR)/; \
 		echo "$(GREEN)[+] Payload saved: $(PAYLOAD_DIR)/payload.bin ($$(stat -c%s $(PAYLOAD_DIR)/payload.bin) bytes)$(RESET)"; \
+	else \
+		echo "$(RED)[-] crypter produced no payload.bin$(RESET)"; exit 1; \
 	fi
 
 # ── Install / Uninstall ────────────────────────────────

@@ -11,7 +11,7 @@
 
 - `aes.c` -> string.h
 - `aes.h` -> stddef.h, stdint.h
-- `crypter.py` -> Crypto.Cipher, hashlib, os, struct, sys
+- `crypter.py` -> Crypto.Cipher, Cryptodome.Cipher, hashlib, os, struct, sys
 - `loader.c` -> psapi.h, stdio.h, stdlib.h, string.h, wincrypt.h, windows.h, winhttp.h, winternl.h
 - `loader2.c` -> psapi.h, shellapi.h, stdbool.h, stdint.h, stdio.h, stdlib.h, string.h, wincrypt.h, windows.h, winhttp.h, winternl.h
 - `loader3.c` -> psapi.h, shellapi.h, stdbool.h, stdint.h, stdio.h, stdlib.h, string.h, wincrypt.h, windows.h, winhttp.h, winternl.h

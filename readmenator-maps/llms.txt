@@ -1,6 +1,6 @@
 # CompressLoader
 
-> Static analysis knowledge base for CompressLoader: 2 communities, 17 files, 91 imports, 4 languages, 471 symbols.
+> Static analysis knowledge base for CompressLoader: 2 communities, 17 files, 92 imports, 4 languages, 472 symbols.
 
 Generated offline by readmenator (zero LLM tokens). Start with the wiki index for the big picture, then the agent INDEX for file lookup.
 
@@ -16,7 +16,7 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 
 ## GraphRAG
 
-- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 557 | Relationships: 908 | Communities: 3 | Themes: 0 | Text units: 478
+- [readmenator-graphrag/REPORTS.md](md/readmenator-graphrag/REPORTS.md): Entities: 559 | Relationships: 910 | Communities: 3 | Themes: 0 | Text units: 479
 
 ## Agent Docs
 
@@ -27,7 +27,7 @@ Generated offline by readmenator (zero LLM tokens). Start with the wiki index fo
 - [readmenator-agent/CONCEPTS.md](md/readmenator-agent/CONCEPTS.md): Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges (INFERRED).
 - [readmenator-agent/KB_root.md](md/readmenator-agent/KB_root.md): Doc: tiny-AES-c (https://github.com/kokke/tiny-AES-c)
 - [readmenator-agent/KB_root_p2.md](md/readmenator-agent/KB_root_p2.md): LZ4streamDecodetinternal (struct, line 52)
-- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 17 files at commit 57dd0d39b1db. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
+- [readmenator-agent/MEMORY.md](md/readmenator-agent/MEMORY.md): Generated from 17 files at commit bfab58748d30. Read this first, then readmenator-wiki/index.md, then readmenator . ask "<question>" for anything specific.
 - [readmenator-agent/SECURITY.md](md/readmenator-agent/SECURITY.md)
 - [readmenator-agent/SYMBOLS.md](md/readmenator-agent/SYMBOLS.md)
 - [readmenator-agent/recipes/add-function.md](md/readmenator-agent/recipes/add-function.md): Find the target file by purpose: grep -in '<topic>' readmenator-agent/INDEX.md

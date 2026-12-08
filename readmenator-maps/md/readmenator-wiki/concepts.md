@@ -12,12 +12,12 @@ Second-brain semantic layer: nouns map atomically to file sets (EXTRACTED); verb
 | `encrypt` | 7 | 9 | `aes.c`, `aes.h`, `loader2.c`, `loader3.c`, `loader4.c` |
 | `lzss` | 7 | 9 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
 | `hook` | 6 | 54 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
-| `command` | 6 | 12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
+| `command` | 6 | 15 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
+| `process` | 6 | 14 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
+| `line` | 6 | 13 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
 | `data` | 6 | 12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
-| `line` | 6 | 12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
 | `read` | 6 | 12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
 | `crt` | 6 | 11 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
-| `process` | 6 | 10 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
 | `destruct` | 6 | 8 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
 | `self` | 6 | 8 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
 | `secure` | 6 | 7 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c` |
@@ -43,8 +43,8 @@ Second-brain semantic layer: nouns map atomically to file sets (EXTRACTED); verb
 | `fluctuation` | 5 | 9 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |
 | `ntdll` | 5 | 9 | `loader.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |
 | `sleep` | 5 | 9 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |
+| `loader` | 5 | 7 | `loader.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |
 | `lean` | 5 | 6 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |
-| `loader` | 5 | 6 | `loader.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |
 | `mean` | 5 | 6 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |
 | `set` | 5 | 6 | `aes.c`, `aes.h`, `loader4.c`, `lz4.c`, `lz4.h` |
 | `win32` | 5 | 6 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c` |

@@ -18,13 +18,13 @@ Open work clusters around documentation (47% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 17 |
-| Symbols | 471 |
+| Symbols | 472 |
 | Resolved imports | 4 |
 | Languages | c, h, py, sh |
 | Communities | 3 |
 | Doc coverage | 47% (8/17 files) |
 | Security findings | 0 |
-| Estimated read cost | ~3916 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~4073 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -51,7 +51,7 @@ readmenator query "<question>" --target CompressLoader
 | `loader6.c` | 8.5 |
 | `lz4.h` | 7.3 |
 | `aes.c` | 6.3 |
-| `loader4.c` | 6.1 |
+| `loader4.c` | 6.2 |
 
 ## Strongest Connections
 

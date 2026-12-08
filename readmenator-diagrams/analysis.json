@@ -1,7 +1,7 @@
 {
  "metadata": {
-  "generated_at": "2026-12-07T22:28:32.636596+00:00",
-  "source_tree_hash": "546898513470cbddcbbe0f476206b794ca96f864b1d75156e8880e8085acb334",
+  "generated_at": "2026-12-08T00:09:50.142405+00:00",
+  "source_tree_hash": "b968548aae6aec6e38fba151e9424a9eab40b1f5e036c2a042ce004826ca4d5f",
   "repo_name": "CompressLoader",
   "depth_level": 1,
   "depth_cap": 3,
@@ -49,7 +49,7 @@
   },
   "loader4.c": {
    "language": "c",
-   "symbols": 61
+   "symbols": 62
   },
   "loader5.c": {
    "language": "c",
@@ -504,26 +504,26 @@
   "crypter.py|crypter.py::AESencrypt": {
    "file_path": "crypter.py",
    "qualified_name": "crypter.py::AESencrypt",
-   "start_line": 9,
-   "end_line": 18,
+   "start_line": 12,
+   "end_line": 21,
    "type": "FUNCTION",
-   "content_hash": "02247ec6302f9c7d"
+   "content_hash": "07a5c6b28c4d5051"
   },
   "crypter.py|crypter.py::change_ext": {
    "file_path": "crypter.py",
    "qualified_name": "crypter.py::change_ext",
-   "start_line": 19,
-   "end_line": 23,
+   "start_line": 22,
+   "end_line": 26,
    "type": "FUNCTION",
-   "content_hash": "fae4abd686bbb339"
+   "content_hash": "03ab01ea146d1b77"
   },
   "crypter.py|crypter.py::main": {
    "file_path": "crypter.py",
    "qualified_name": "crypter.py::main",
-   "start_line": 24,
-   "end_line": 98,
+   "start_line": 27,
+   "end_line": 101,
    "type": "FUNCTION",
-   "content_hash": "fe0002e838d72228"
+   "content_hash": "c7242c0dc3bf369b"
   },
   "loader.c|loader.c::_CRT_RAND_S": {
    "file_path": "loader.c",
@@ -1721,457 +1721,465 @@
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::_CRT_SECURE_NO_WARNINGS",
    "start_line": 52,
-   "end_line": 54,
+   "end_line": 65,
    "type": "FUNCTION",
    "content_hash": "de9fef3e347b31b2"
   },
   "loader4.c|loader4.c::NT_SUCCESS": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::NT_SUCCESS",
-   "start_line": 55,
-   "end_line": 57,
+   "start_line": 66,
+   "end_line": 68,
    "type": "FUNCTION",
-   "content_hash": "128ffd0466669839"
+   "content_hash": "d2f9f1a36c3fb649"
   },
   "loader4.c|loader4.c::NtCurrentThread": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::NtCurrentThread",
-   "start_line": 58,
-   "end_line": 58,
+   "start_line": 69,
+   "end_line": 69,
    "type": "FUNCTION",
-   "content_hash": "2825b82bed4a9260"
+   "content_hash": "00a9e54cc32f647d"
   },
   "loader4.c|loader4.c::NtCurrentProcess": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::NtCurrentProcess",
-   "start_line": 59,
-   "end_line": 61,
+   "start_line": 70,
+   "end_line": 72,
    "type": "FUNCTION",
-   "content_hash": "dbab434ff9172be2"
+   "content_hash": "f3ca18ea4e2ed5c6"
   },
   "loader4.c|loader4.c::EI": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::EI",
-   "start_line": 62,
-   "end_line": 62,
+   "start_line": 73,
+   "end_line": 73,
    "type": "FUNCTION",
-   "content_hash": "10c355b500933211"
+   "content_hash": "c01fd763ca4ab90e"
   },
   "loader4.c|loader4.c::EJ": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::EJ",
-   "start_line": 63,
-   "end_line": 63,
+   "start_line": 74,
+   "end_line": 74,
    "type": "FUNCTION",
-   "content_hash": "2508e054c4e8954b"
+   "content_hash": "80f18fb96541a6de"
   },
   "loader4.c|loader4.c::P": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::P",
-   "start_line": 64,
-   "end_line": 64,
+   "start_line": 75,
+   "end_line": 75,
    "type": "FUNCTION",
-   "content_hash": "fff80606f3561cac"
+   "content_hash": "f0ec6a63f48373b6"
   },
   "loader4.c|loader4.c::N": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::N",
-   "start_line": 65,
-   "end_line": 65,
+   "start_line": 76,
+   "end_line": 76,
    "type": "FUNCTION",
-   "content_hash": "57fa181bf800143b"
+   "content_hash": "8c6e01baec1ce675"
   },
   "loader4.c|loader4.c::F": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::F",
-   "start_line": 66,
-   "end_line": 68,
+   "start_line": 77,
+   "end_line": 79,
    "type": "FUNCTION",
-   "content_hash": "bbbe6481e0d0d59f"
+   "content_hash": "04d1cc134439f772"
   },
   "loader4.c|loader4.c::OBFUSCATE_KEY": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::OBFUSCATE_KEY",
-   "start_line": 69,
-   "end_line": 71,
+   "start_line": 80,
+   "end_line": 82,
    "type": "FUNCTION",
-   "content_hash": "3d8658f9a26e4991"
+   "content_hash": "7508524dc37ffe79"
   },
   "loader4.c|loader4.c::OBFSTR": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::OBFSTR",
-   "start_line": 72,
-   "end_line": 84,
+   "start_line": 83,
+   "end_line": 95,
    "type": "FUNCTION",
-   "content_hash": "4c880f9507ba77c4"
+   "content_hash": "0d168a5844dc6a2b"
   },
   "loader4.c|loader4.c::OBFSTRW": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::OBFSTRW",
-   "start_line": 85,
-   "end_line": 97,
+   "start_line": 96,
+   "end_line": 108,
    "type": "FUNCTION",
-   "content_hash": "9d1d328b627f1965"
+   "content_hash": "5c1f2a53058ac936"
   },
   "loader4.c|loader4.c::BitReader": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::BitReader",
-   "start_line": 98,
-   "end_line": 103,
+   "start_line": 109,
+   "end_line": 114,
    "type": "CLASS",
-   "content_hash": "eee05c0b2ad2843a"
+   "content_hash": "e64a0c5aeffc702f"
   },
   "loader4.c|loader4.c::read_bit": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::read_bit",
-   "start_line": 104,
-   "end_line": 112,
+   "start_line": 115,
+   "end_line": 123,
    "type": "FUNCTION",
-   "content_hash": "167a7ff3bd0fd828"
+   "content_hash": "952d6158fed09804"
   },
   "loader4.c|loader4.c::read_bits": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::read_bits",
-   "start_line": 113,
-   "end_line": 123,
+   "start_line": 124,
+   "end_line": 134,
    "type": "FUNCTION",
-   "content_hash": "039eb9ce0f83e978"
+   "content_hash": "cd6d9a0cdbae0f93"
   },
   "loader4.c|loader4.c::deobf": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::deobf",
-   "start_line": 124,
-   "end_line": 131,
+   "start_line": 135,
+   "end_line": 142,
    "type": "FUNCTION",
-   "content_hash": "360eb2d39f699d96"
+   "content_hash": "77e00cabdb570bc2"
   },
   "loader4.c|loader4.c::SetHWBP_NtContinue": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::SetHWBP_NtContinue",
-   "start_line": 132,
-   "end_line": 162,
+   "start_line": 143,
+   "end_line": 173,
    "type": "FUNCTION",
-   "content_hash": "8535e10e51e7a1c6"
+   "content_hash": "e678acf346c332a3"
   },
   "loader4.c|loader4.c::lzss_decode_mem": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::lzss_decode_mem",
-   "start_line": 163,
-   "end_line": 218,
+   "start_line": 174,
+   "end_line": 229,
    "type": "FUNCTION",
-   "content_hash": "ae3bd81b6bc80951"
+   "content_hash": "c22d99ef9a143cb9"
   },
   "loader4.c|loader4.c::PatchETW": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::PatchETW",
-   "start_line": 219,
-   "end_line": 251,
+   "start_line": 230,
+   "end_line": 262,
    "type": "FUNCTION",
-   "content_hash": "f46fa389c260f09a"
+   "content_hash": "2cb91ef717156c03"
   },
   "loader4.c|loader4.c::DecryptAES": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::DecryptAES",
-   "start_line": 252,
-   "end_line": 275,
+   "start_line": 263,
+   "end_line": 286,
    "type": "FUNCTION",
-   "content_hash": "d103245a73f5dd6a"
+   "content_hash": "12584f699d6f8b3e"
   },
   "loader4.c|loader4.c::UPTR": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::UPTR",
-   "start_line": 278,
-   "end_line": 286,
+   "start_line": 289,
+   "end_line": 297,
    "type": "FUNCTION",
-   "content_hash": "5216632051a219af"
+   "content_hash": "3f3aa53f439490d1"
   },
   "loader4.c|loader4.c::FluctuationMetadata": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::FluctuationMetadata",
-   "start_line": 287,
-   "end_line": 294,
+   "start_line": 298,
+   "end_line": 305,
    "type": "CLASS",
-   "content_hash": "b963fa2a70f314f1"
+   "content_hash": "c6987227bcea547f"
   },
   "loader4.c|loader4.c::HookTrampolineBuffers": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::HookTrampolineBuffers",
-   "start_line": 295,
-   "end_line": 304,
+   "start_line": 306,
+   "end_line": 315,
    "type": "CLASS",
-   "content_hash": "a7430dc3fe993b59"
+   "content_hash": "885756cac85ddaeb"
   },
   "loader4.c|loader4.c::HookedSleep": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::HookedSleep",
-   "start_line": 305,
-   "end_line": 309,
+   "start_line": 316,
+   "end_line": 320,
    "type": "CLASS",
-   "content_hash": "dee0c7b38c27b556"
+   "content_hash": "e328a736c01bc9ca"
   },
   "loader4.c|loader4.c::DATA": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::DATA",
-   "start_line": 310,
-   "end_line": 326,
+   "start_line": 321,
+   "end_line": 337,
    "type": "CLASS",
-   "content_hash": "9e05e74fd91faadd"
+   "content_hash": "866f509d710ac5d6"
   },
   "loader4.c|loader4.c::log": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::log",
-   "start_line": 327,
-   "end_line": 350,
+   "start_line": 338,
+   "end_line": 361,
    "type": "FUNCTION",
-   "content_hash": "eb1f51a0040994c2"
+   "content_hash": "21ac881e685a3ec3"
   },
   "loader4.c|loader4.c::get_return_address": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::get_return_address",
-   "start_line": 351,
-   "end_line": 354,
+   "start_line": 362,
+   "end_line": 365,
    "type": "FUNCTION",
-   "content_hash": "13898dcf85edf71e"
+   "content_hash": "775fe382be1aaa8b"
   },
   "loader4.c|loader4.c::xor32": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::xor32",
-   "start_line": 355,
-   "end_line": 361,
+   "start_line": 366,
+   "end_line": 372,
    "type": "FUNCTION",
-   "content_hash": "ef9794a5c9a60466"
+   "content_hash": "ce8c2b568ed4027e"
   },
   "loader4.c|loader4.c::isShellcodeThread": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::isShellcodeThread",
-   "start_line": 362,
-   "end_line": 370,
+   "start_line": 373,
+   "end_line": 381,
    "type": "FUNCTION",
-   "content_hash": "bdece5143f9f95ac"
+   "content_hash": "60e24cd6326d0576"
   },
   "loader4.c|loader4.c::shellcodeEncryptDecrypt": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::shellcodeEncryptDecrypt",
-   "start_line": 371,
-   "end_line": 404,
+   "start_line": 382,
+   "end_line": 415,
    "type": "FUNCTION",
-   "content_hash": "0ce669621a9bd496"
+   "content_hash": "b132845a8f719d75"
   },
   "loader4.c|loader4.c::MySleep": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::MySleep",
-   "start_line": 405,
-   "end_line": 418,
+   "start_line": 416,
+   "end_line": 429,
    "type": "FUNCTION",
-   "content_hash": "ae3b2714310594a4"
+   "content_hash": "5dd777a2c9a0efd5"
   },
   "loader4.c|loader4.c::fastTrampoline": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::fastTrampoline",
-   "start_line": 419,
-   "end_line": 457,
+   "start_line": 430,
+   "end_line": 468,
    "type": "FUNCTION",
-   "content_hash": "21c667995356edd9"
+   "content_hash": "a269b40713424c36"
   },
   "loader4.c|loader4.c::VEHHandler": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::VEHHandler",
-   "start_line": 458,
-   "end_line": 475,
+   "start_line": 469,
+   "end_line": 486,
    "type": "FUNCTION",
-   "content_hash": "d4286b2622a27280"
+   "content_hash": "acb047981ca7b3af"
   },
   "loader4.c|loader4.c::masqueradeCmdline": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::masqueradeCmdline",
-   "start_line": 476,
-   "end_line": 505,
+   "start_line": 487,
+   "end_line": 516,
    "type": "FUNCTION",
-   "content_hash": "139459d294160f62"
+   "content_hash": "9b625437aeecad2d"
   },
   "loader4.c|loader4.c::freeargvA": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::freeargvA",
-   "start_line": 506,
-   "end_line": 513,
+   "start_line": 517,
+   "end_line": 524,
    "type": "FUNCTION",
-   "content_hash": "a3f3a703d2c0f340"
+   "content_hash": "c7cf264e9a845c0a"
   },
   "loader4.c|loader4.c::freeargvW": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::freeargvW",
-   "start_line": 514,
-   "end_line": 521,
+   "start_line": 525,
+   "end_line": 532,
    "type": "FUNCTION",
-   "content_hash": "930bbf1f3f4477c2"
+   "content_hash": "00bdd9850cd42498"
   },
   "loader4.c|loader4.c::GetNTHeaders": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::GetNTHeaders",
-   "start_line": 522,
-   "end_line": 532,
+   "start_line": 533,
+   "end_line": 543,
    "type": "FUNCTION",
-   "content_hash": "e1487543c8ba9d1a"
+   "content_hash": "346ba2a8ff2bb59e"
   },
   "loader4.c|loader4.c::GetPEDirectory": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::GetPEDirectory",
-   "start_line": 533,
-   "end_line": 541,
+   "start_line": 544,
+   "end_line": 552,
    "type": "FUNCTION",
-   "content_hash": "d5540e673fa686ed"
+   "content_hash": "428273814ec3ff64"
   },
   "loader4.c|loader4.c::RepairIAT": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::RepairIAT",
-   "start_line": 542,
-   "end_line": 593,
+   "start_line": 553,
+   "end_line": 604,
    "type": "FUNCTION",
-   "content_hash": "635a8093d5753a0c"
+   "content_hash": "9708f430f7326115"
   },
   "loader4.c|loader4.c::hookGetCommandLineA": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hookGetCommandLineA",
-   "start_line": 594,
-   "end_line": 594,
+   "start_line": 605,
+   "end_line": 605,
    "type": "FUNCTION",
-   "content_hash": "517e3d44c3f10a88"
+   "content_hash": "56d1ee5a39cdf43f"
   },
   "loader4.c|loader4.c::hookGetCommandLineW": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hookGetCommandLineW",
-   "start_line": 595,
-   "end_line": 595,
+   "start_line": 606,
+   "end_line": 606,
    "type": "FUNCTION",
-   "content_hash": "32254027b9658ab9"
+   "content_hash": "4e92a0286b5283de"
   },
   "loader4.c|loader4.c::hook__p___argv": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hook__p___argv",
-   "start_line": 596,
-   "end_line": 596,
+   "start_line": 607,
+   "end_line": 607,
    "type": "FUNCTION",
-   "content_hash": "dc11ad667e3f4fd9"
+   "content_hash": "a1cddd1d5a0b1713"
   },
   "loader4.c|loader4.c::hook__p___wargv": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hook__p___wargv",
-   "start_line": 597,
-   "end_line": 597,
+   "start_line": 608,
+   "end_line": 608,
    "type": "FUNCTION",
-   "content_hash": "7c7449483736ae7b"
+   "content_hash": "6a55013dc69af457"
   },
   "loader4.c|loader4.c::hook__p___argc": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hook__p___argc",
-   "start_line": 598,
-   "end_line": 598,
+   "start_line": 609,
+   "end_line": 609,
    "type": "FUNCTION",
-   "content_hash": "28462131395f0195"
+   "content_hash": "12ece2cf45f2abc5"
   },
   "loader4.c|loader4.c::hook__getmainargs": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hook__getmainargs",
-   "start_line": 599,
-   "end_line": 601,
+   "start_line": 610,
+   "end_line": 612,
    "type": "FUNCTION",
-   "content_hash": "4d39050566c135b5"
+   "content_hash": "a2d29ac494a3d3c0"
   },
   "loader4.c|loader4.c::hook__wgetmainargs": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hook__wgetmainargs",
-   "start_line": 602,
-   "end_line": 604,
+   "start_line": 613,
+   "end_line": 615,
    "type": "FUNCTION",
-   "content_hash": "dad107b54ed24d2d"
+   "content_hash": "05cdb3ebb2d7bb28"
   },
   "loader4.c|loader4.c::hookexit": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hookexit",
-   "start_line": 605,
-   "end_line": 608,
+   "start_line": 616,
+   "end_line": 619,
    "type": "FUNCTION",
-   "content_hash": "2dfc65c42bb33f3b"
+   "content_hash": "c07e71700b375c00"
   },
   "loader4.c|loader4.c::hookExitProcess": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::hookExitProcess",
-   "start_line": 609,
-   "end_line": 612,
+   "start_line": 620,
+   "end_line": 623,
    "type": "FUNCTION",
-   "content_hash": "f80a4a5a9f995854"
+   "content_hash": "0785db44c5f5b4e1"
   },
   "loader4.c|loader4.c::RunPE": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::RunPE",
-   "start_line": 613,
-   "end_line": 618,
+   "start_line": 624,
+   "end_line": 629,
    "type": "FUNCTION",
-   "content_hash": "1fbb7809f846ec24"
+   "content_hash": "1e012d0f41b988e8"
   },
   "loader4.c|loader4.c::PELoader": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::PELoader",
-   "start_line": 619,
-   "end_line": 713,
+   "start_line": 630,
+   "end_line": 724,
    "type": "FUNCTION",
-   "content_hash": "3ebe86b746c8f01d"
+   "content_hash": "aa5e98ddab319104"
   },
   "loader4.c|loader4.c::aa_flag": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::aa_flag",
-   "start_line": 714,
-   "end_line": 723,
+   "start_line": 725,
+   "end_line": 734,
    "type": "FUNCTION",
-   "content_hash": "01728ec61e7686ab"
+   "content_hash": "3353e4757b8939d1"
   },
   "loader4.c|loader4.c::anti_analysis": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::anti_analysis",
-   "start_line": 724,
-   "end_line": 753,
+   "start_line": 735,
+   "end_line": 764,
    "type": "FUNCTION",
-   "content_hash": "ba037d74c0404928"
+   "content_hash": "bb4cdca4420e86ce"
   },
   "loader4.c|loader4.c::selfDestruct": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::selfDestruct",
-   "start_line": 754,
-   "end_line": 780,
+   "start_line": 765,
+   "end_line": 791,
    "type": "FUNCTION",
-   "content_hash": "56d4c99abcdbca8d"
+   "content_hash": "c2e88d11df8fa96e"
   },
   "loader4.c|loader4.c::getNtdll": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::getNtdll",
-   "start_line": 781,
-   "end_line": 818,
+   "start_line": 792,
+   "end_line": 829,
    "type": "FUNCTION",
-   "content_hash": "dbafd4de672bedf2"
+   "content_hash": "ec03c6448d35778b"
   },
   "loader4.c|loader4.c::Unhook": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::Unhook",
-   "start_line": 819,
-   "end_line": 844,
+   "start_line": 830,
+   "end_line": 855,
    "type": "FUNCTION",
-   "content_hash": "3c4554f9bc573512"
+   "content_hash": "67c00cb71c63694a"
   },
   "loader4.c|loader4.c::GetData": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::GetData",
-   "start_line": 845,
-   "end_line": 912,
+   "start_line": 856,
+   "end_line": 931,
    "type": "FUNCTION",
-   "content_hash": "00c54fab9db90595"
+   "content_hash": "d558904ac40ffa22"
+  },
+  "loader4.c|loader4.c::lz_relaunch_detached": {
+   "file_path": "loader4.c",
+   "qualified_name": "loader4.c::lz_relaunch_detached",
+   "start_line": 932,
+   "end_line": 963,
+   "type": "FUNCTION",
+   "content_hash": "18faa41f938f7335"
   },
   "loader4.c|loader4.c::main": {
    "file_path": "loader4.c",
    "qualified_name": "loader4.c::main",
-   "start_line": 913,
-   "end_line": 1025,
+   "start_line": 964,
+   "end_line": 1077,
    "type": "FUNCTION",
-   "content_hash": "b8d15cf2bfdaae76"
+   "content_hash": "eea00ad234f056dd"
   },
   "loader5.c|loader5.c::WIN32_LEAN_AND_MEAN": {
    "file_path": "loader5.c",

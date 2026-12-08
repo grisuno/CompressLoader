@@ -25,7 +25,7 @@ flowchart LR
 
 ### `AESencrypt`
 
-`function` | [crypter.py:9](../../crypter.py#L9)
+`function` | [crypter.py:12](../../crypter.py#L12)
 
 ```python
 def AESencrypt(plaintext, key)
@@ -46,7 +46,7 @@ def AESencrypt(plaintext, key)
 
 ### `change_ext`
 
-`function` | [crypter.py:19](../../crypter.py#L19)
+`function` | [crypter.py:22](../../crypter.py#L22)
 
 ```python
 def change_ext(filename, new_ext)
@@ -69,7 +69,7 @@ Reemplaza la extensión del archivo por una nueva (sin el punto).
 
 ### `main`
 
-`function` | [crypter.py:24](../../crypter.py#L24)
+`function` | [crypter.py:27](../../crypter.py#L27)
 
 ```python
 def main()

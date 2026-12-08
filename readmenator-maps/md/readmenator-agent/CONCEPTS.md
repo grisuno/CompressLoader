@@ -10,12 +10,12 @@ Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges 
 - `encrypt` | files=7 | mentions=9 | `aes.c`, `aes.h`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `lzss` | files=7 | mentions=9 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`, `lzss.c`
 - `hook` | files=6 | mentions=54 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
-- `command` | files=6 | mentions=12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
+- `command` | files=6 | mentions=15 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
+- `process` | files=6 | mentions=14 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
+- `line` | files=6 | mentions=13 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `data` | files=6 | mentions=12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
-- `line` | files=6 | mentions=12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `read` | files=6 | mentions=12 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `crt` | files=6 | mentions=11 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
-- `process` | files=6 | mentions=10 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `destruct` | files=6 | mentions=8 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `self` | files=6 | mentions=8 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `secure` | files=6 | mentions=7 | `loader.c`, `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
@@ -41,8 +41,8 @@ Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges 
 - `fluctuation` | files=5 | mentions=9 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `ntdll` | files=5 | mentions=9 | `loader.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `sleep` | files=5 | mentions=9 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
+- `loader` | files=5 | mentions=7 | `loader.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `lean` | files=5 | mentions=6 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
-- `loader` | files=5 | mentions=6 | `loader.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `mean` | files=5 | mentions=6 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`
 - `set` | files=5 | mentions=6 | `aes.c`, `aes.h`, `loader4.c`, `lz4.c`, `lz4.h`
 - `win32` | files=5 | mentions=6 | `loader2.c`, `loader3.c`, `loader4.c`, `loader5.c`, `loader6.c`

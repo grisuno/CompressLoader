@@ -1,16 +1,16 @@
 {
   "tool": "readmenator",
   "schema_version": 2,
-  "generated_at": "2026-12-07T22:27:14Z",
+  "generated_at": "2026-12-08T00:08:47Z",
   "project_root": ".",
   "project_name": "CompressLoader",
-  "git_commit": "57dd0d39b1dbc64d164fc02bb16e72f91fbae8b5",
+  "git_commit": "bfab58748d308f437f3461d787f905e9968ed046",
   "git_branch": "main",
-  "source_fingerprint": "546898513470cbddcbbe0f476206b794ca96f864b1d75156e8880e8085acb334",
+  "source_fingerprint": "b968548aae6aec6e38fba151e9424a9eab40b1f5e036c2a042ce004826ca4d5f",
   "freshness_check": "readmenator . fresh  # exit 0 = docs match sources, exit 1 = run: readmenator . --rebuild",
   "files": 17,
-  "symbols": 471,
-  "imports": 91,
+  "symbols": 472,
+  "imports": 92,
   "calls": 50,
   "inherits": 0,
   "resolved_imports": 4,
@@ -45,13 +45,13 @@
   "documents": [
     {
       "path": "API.md",
-      "lines": 327,
-      "approx_tokens": 7493
+      "lines": 328,
+      "approx_tokens": 7517
     },
     {
       "path": "ARCHITECTURE.md",
       "lines": 26,
-      "approx_tokens": 313
+      "approx_tokens": 318
     },
     {
       "path": "CONCEPTS.md",
@@ -61,7 +61,7 @@
     {
       "path": "GOTCHAS.md",
       "lines": 49,
-      "approx_tokens": 654
+      "approx_tokens": 655
     },
     {
       "path": "INDEX.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "KB_root.md",
-      "lines": 481,
-      "approx_tokens": 8352
+      "lines": 482,
+      "approx_tokens": 8375
     },
     {
       "path": "KB_root_p2.md",
@@ -90,8 +90,8 @@
     },
     {
       "path": "SYMBOLS.md",
-      "lines": 475,
-      "approx_tokens": 10243
+      "lines": 476,
+      "approx_tokens": 10268
     },
     {
       "path": "recipes/add-function.md",
